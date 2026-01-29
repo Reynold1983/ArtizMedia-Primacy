@@ -1,0 +1,85 @@
+This brief is designed to provide your developers with a clear roadmap for the structural and thematic overhaul of the website, focusing on the **"Dignified Aging"** campaign while integrating the relationship with **Primacy Care Australia**.
+
+---
+
+# Developer Brief: Website Redesign & "Dignified Aging" Integration
+
+## 1. Core Brand Alignment: The Australia-India Connection
+
+**Objective:** Establish Primacy In-Home Care as the Indian extension of Primacy Care Australia.
+
+* **Relationship Text:** "Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, bringing over 15 years of NDIS-registered expertise and Australian clinical governance to Kerala."
+* **Visual Requirement:** The header must feature both logos or a unified "Primacy Group" brand.
+* **Action:** Remove all "Chronographic/Timeline" dates (e.g., "Founded in 2008"). Focus instead on **"15+ Years of Proven Experience"** to keep the content evergreen and avoid a dated feel.
+
+---
+
+## 2. Campaign Focus: "Dignified Aging"
+
+**Concept:** Positioning elder care not as a crisis response, but as a professional life-stage plan (comparable to how parents plan for a child's education).
+
+### Stage 1: The Transition Bridge (Hospital to Home)
+
+* **Focus:** Immediate recovery and safety.
+* **The Workflow (UI to reflect this linear path):**
+1. **Hospital Transitioning:** Coordination with hospital discharge teams.
+2. **Initial Assessment:** Clinical and environmental safety audit.
+3. **Care Planning:** Collaborative goal setting with family.
+4. **Care Support:** Execution by verified nursing/support staff at home.
+5. **Re-Assessment:** Monthly audits to update care plans based on recovery or changing needs.
+
+
+
+### Stage 2: The Dignified Aging Plan (Proactive Planning)
+
+* **Target:** Children of parents aged 65+.
+* **The Message:** "You planned your child’s future; now professionally plan your parents' later years."
+* **Key Feature:** **"The 65+ Dignified Aging Assessment"** (Free Tool).
+* **Developer Task:** Create a dedicated landing page/funnel for kids to book a free assessment for their parents.
+
+---
+
+## 3. Structural Site Changes (Architectural Flow)
+
+### A. Navigation Update
+
+* Replace "Packages" with **"Dignified Aging Plans"**.
+* Add a prominent CTA button: **"Free 65+ Assessment"**.
+
+### B. New Page Structure: "The Dignified Aging Journey"
+
+Developers should build a scroll-based storytelling page divided into:
+
+* **The Philosophy:** Compare "Childhood Planning" vs "Senior Planning."
+* **The Stages:** Use a toggle or tabbed interface to switch between **Stage 1 (Crisis/Transition)** and **Stage 2 (Proactive Planning)**.
+* **The Australian Edge:** Highlight how Australian standards ensure dignity and autonomy.
+
+---
+
+## 4. Technical Tasks for Developers
+
+1. **Remove Timelines:** Audit all pages (`/about`, `/home`, `/franchise`) and delete specific historical dates/timelines. Replace with "Years of Excellence" metrics.
+2. **Lead Capture Funnel:** Build a custom multi-step form for the "Dignified Aging Assessment." Fields should include:
+* Parent's Age.
+* Current living situation.
+* Location (India) vs. Requester Location (Global).
+
+
+3. **Dynamic Campaign Banner:** A site-wide "Smart Bar" at the top: *"Planning for your parents' 65+ journey? Book a Free Dignified Aging Assessment Today."*
+4. **Mobile Optimization:** Ensure the "Stage 1 & Stage 2" workflows are presented as a clean, vertical step-by-step list on mobile devices.
+
+---
+
+## 5. Content Style Guide
+
+* **Tone:** Empathetic, Professional, Proactive, and High-Standard.
+* **Keywords:** Professional Life-Stage Planning, Clinical Governance, Australian Standards, 65+ Assessment, Transition Care.
+* **Imagery:** Multi-generational families, professional nursing staff in Kerala settings, Australian healthcare certifications.
+
+---
+
+**Next Steps for Developer:**
+
+* Please provide a **wireframe** for the "Dignified Aging" landing page.
+* Confirm the removal of all chronological date references.
+* Propose a layout for the "Primacy Australia x Primacy India" partnership section on the homepage.
