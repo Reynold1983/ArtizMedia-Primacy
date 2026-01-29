@@ -6,6 +6,19 @@ Primacy In-Home Care is a healthcare website for an in-home care service provide
 
 The core marketing campaign is "Dignified Aging" - positioning elder care as a proactive life-stage plan rather than a crisis response. Key features include a free 65+ assessment tool, service information, franchise opportunities, and an overseas family coordination portal.
 
+## Recent Changes (January 2026)
+
+### Dignified Aging Campaign Launch
+- **New Landing Page**: `/dignified-aging` with scroll-based storytelling, Philosophy section, Stage 1/2 tabbed workflows, and integrated assessment form
+- **Stage 1 (Transition Bridge)**: 5-step hospital-to-home workflow visualization
+- **Stage 2 (Proactive Planning)**: Recommended path for children of 65+ parents with health baseline, emergency preparedness, monthly monitoring features
+- **SmartBanner**: Dismissible campaign banner promoting "Free 65+ Assessment" across all pages
+- **Navigation Update**: Renamed "Packages" to "Dignified Aging Plans" in header/footer
+- **CTA Standardization**: All CTAs site-wide updated to "Free 65+ Assessment" pointing to `/dignified-aging#assessment`
+- **Evergreen Messaging**: Removed all specific dates (2008, 2015, etc.) from About page; replaced with evergreen metrics (15+ Years, 500+ Families, ISO Certified, NDIS Registered)
+- **Legacy Routes**: `/assessment` and `/packages` now redirect to `/dignified-aging`
+- **Branding**: Emphasized "Primacy Group (Australia | India)" partnership throughout
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
