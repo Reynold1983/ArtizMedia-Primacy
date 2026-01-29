@@ -71,11 +71,6 @@ export const TRUST_BADGES = [
     icon: "Shield",
   },
   {
-    title: "ISO Certified",
-    description: "International quality standards",
-    icon: "Award",
-  },
-  {
     title: "15+ Years",
     description: "Australian healthcare experience",
     icon: "Clock",

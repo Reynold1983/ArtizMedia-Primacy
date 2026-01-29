@@ -15,7 +15,7 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **SmartBanner**: Dismissible campaign banner promoting "Free 65+ Assessment" across all pages
 - **Navigation Update**: Renamed "Packages" to "Dignified Aging Plans" in header/footer
 - **CTA Standardization**: All CTAs site-wide updated to "Free 65+ Assessment" pointing to `/dignified-aging#assessment`
-- **Evergreen Messaging**: Removed all specific dates (2008, 2015, etc.) from About page; replaced with evergreen metrics (15+ Years, 500+ Families, ISO Certified, NDIS Registered)
+- **Evergreen Messaging**: Removed all specific dates (2008, 2015, etc.) from About page; replaced with evergreen metrics (15+ Years, 500+ Families, NDIS Registered)
 - **Legacy Routes**: `/assessment` and `/packages` now redirect to `/dignified-aging`
 - **Branding**: Emphasized "Primacy Group (Australia | India)" partnership throughout
 

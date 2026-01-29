@@ -35,7 +35,6 @@ const values = [
 const achievements = [
   { metric: "15+", label: "Years of Excellence", description: "Proven Australian healthcare experience" },
   { metric: "NDIS", label: "Registered Provider", description: "AHPRA registration and Australian certification" },
-  { metric: "ISO", label: "Certified Quality", description: "International quality standards certification" },
   { metric: "500+", label: "Families Served", description: "Trusted by families across Kerala" },
 ];
 

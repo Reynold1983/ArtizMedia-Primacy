@@ -9,7 +9,7 @@ interface SEOHeadProps {
 }
 
 const BASE_TITLE = "Primacy In-Home Care";
-const DEFAULT_DESCRIPTION = "Primacy In-Home Care brings 15+ years of Australian healthcare expertise to Kerala. Government licensed, ISO certified home nursing, palliative care, rehabilitation & elderly care services. 24/7 support for NRI families.";
+const DEFAULT_DESCRIPTION = "Primacy In-Home Care brings 15+ years of Australian healthcare expertise to Kerala. Government licensed home nursing, palliative care, rehabilitation & elderly care services. 24/7 support for NRI families.";
 const DEFAULT_KEYWORDS = "home care Kerala, in-home nursing Kottayam, elderly care Ernakulam, palliative care India, Australian standard healthcare, NRI family care, geriatric nursing Kerala, home nursing services";
 
 export function SEOHead({
