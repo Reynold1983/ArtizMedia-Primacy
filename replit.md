@@ -20,7 +20,7 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **Branding**: Emphasized "Primacy Group (Australia | India)" partnership throughout
 
 ### Triple-Partnership Integration
-- **Contact Update**: Primary phone updated to +91 99954 44167, email to care@primacyinhomecare.co.in
+- **Contact Update**: Primary phone updated to +91 99954 44167, email to info@primacyinhomecare.co.in
 - **Partnership Section**: New 3-column layout on Home and About pages featuring:
   - Primacy In-Home Care India (Local Expertise)
   - Primacy Care Australia (Clinical Governance) - linked to primacycare.com.au
