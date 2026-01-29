@@ -10,14 +10,24 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 
 ### Dignified Aging Campaign Launch
 - **New Landing Page**: `/dignified-aging` with scroll-based storytelling, Philosophy section, Stage 1/2 tabbed workflows, and integrated assessment form
-- **Stage 1 (Transition Bridge)**: 5-step hospital-to-home workflow visualization
-- **Stage 2 (Proactive Planning)**: Recommended path for children of 65+ parents with health baseline, emergency preparedness, monthly monitoring features
+- **Stage 1 (Transition Bridge)**: 5-step hospital-to-home workflow with Recovery Plus Support protocol badge
+- **Stage 2 (Proactive Planning)**: Recommended path with Primacy Care Australia Standards badge, based on Australian Aged Care model
 - **SmartBanner**: Dismissible campaign banner promoting "Free 65+ Assessment" across all pages
 - **Navigation Update**: Renamed "Packages" to "Dignified Aging Plans" in header/footer
 - **CTA Standardization**: All CTAs site-wide updated to "Free 65+ Assessment" pointing to `/dignified-aging#assessment`
 - **Evergreen Messaging**: Removed all specific dates (2008, 2015, etc.) from About page; replaced with evergreen metrics (15+ Years, 500+ Families, ISO Certified, NDIS Registered)
 - **Legacy Routes**: `/assessment` and `/packages` now redirect to `/dignified-aging`
 - **Branding**: Emphasized "Primacy Group (Australia | India)" partnership throughout
+
+### Triple-Partnership Integration
+- **Contact Update**: Primary phone updated to +91 99954 44167, email to care@primacyinhomecare.co.in
+- **Partnership Section**: New 3-column layout on Home and About pages featuring:
+  - Primacy In-Home Care India (Local Expertise)
+  - Primacy Care Australia (Clinical Governance) - linked to primacycare.com.au
+  - Recovery Plus Support (Specialist Recovery Partner) - linked to recoveryplussupport.com.au
+- **Footer Partnership Ribbon**: "Partnering With" section with links to Australian partners
+- **SEO Metadata**: Updated across pages to include partnership messaging and NDIS keywords
+- **Partner Links**: External links use `rel="noopener nofollow"` for SEO best practices
 
 ## User Preferences
 
