@@ -146,8 +146,8 @@ export default function DignifiedAging() {
     <>
       <SEOHead
         title="Dignified Aging Plans"
-        description="Professional life-stage planning for your parents' 65+ journey. Free assessment for proactive care planning. Australian-standard clinical governance in Kerala."
-        keywords="dignified aging, 65+ care planning, elderly care plans, senior care India, proactive aging, Australian healthcare Kerala"
+        description="Primacy In-Home Care India | Dignified Aging Plans | Partnered with Primacy Care Australia & Recovery Plus Support. Free 65+ assessment for proactive care planning."
+        keywords="dignified aging, 65+ care planning, elderly care plans, senior care India, proactive aging, Australian healthcare Kerala, NDIS, Primacy Care Australia, Recovery Plus Support"
         canonicalPath="/dignified-aging"
       />
       <main>
@@ -260,9 +260,12 @@ export default function DignifiedAging() {
               <TabsContent value="stage1" className="mt-0">
                 <Card>
                   <CardHeader>
+                    <div className="flex items-center gap-2 mb-2">
+                      <Badge variant="secondary">Recovery Plus Support Protocol</Badge>
+                    </div>
                     <CardTitle>The Transition Bridge</CardTitle>
                     <CardDescription>
-                      Hospital to Home: Immediate recovery and safety focused care
+                      Hospital to Home: Professional recovery coordination using Australian recovery protocols
                     </CardDescription>
                   </CardHeader>
                   <CardContent>
@@ -301,12 +304,13 @@ export default function DignifiedAging() {
               <TabsContent value="stage2" className="mt-0">
                 <Card className="border-primary">
                   <CardHeader>
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       <Badge>Recommended</Badge>
+                      <Badge variant="secondary">Primacy Care Australia Standards</Badge>
                     </div>
                     <CardTitle className="mt-2">The Dignified Aging Plan</CardTitle>
                     <CardDescription>
-                      Proactive Planning: For children of parents aged 65+
+                      Proactive Planning: Based on the Australian Aged Care model for parents 65+
                     </CardDescription>
                   </CardHeader>
                   <CardContent>

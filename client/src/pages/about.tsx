@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { SEOHead } from "@/components/seo-head";
 import { TeamSection } from "@/components/team-section";
 import { CTASection } from "@/components/cta-section";
+import { PartnershipSection } from "@/components/partnership-section";
 import teamImage from "@/assets/images/team.jpg";
 
 const values = [
@@ -43,8 +44,8 @@ export default function About() {
     <>
       <SEOHead
         title="About Us"
-        description="Learn about Primacy In-Home Care's 15+ years of Australian healthcare expertise now serving Kerala. Meet our team and discover our commitment to quality care."
-        keywords="about Primacy, home care company Kerala, Australian healthcare India, elderly care provider, healthcare team Kerala"
+        description="Primacy In-Home Care India | Partnered with Primacy Care Australia & Recovery Plus Support. 15+ years of NDIS-registered expertise now serving Kerala."
+        keywords="about Primacy, home care company Kerala, Australian healthcare India, elderly care provider, healthcare team Kerala, NDIS, Primacy Care Australia, Recovery Plus Support"
         canonicalPath="/about"
       />
       <main>
@@ -155,6 +156,7 @@ export default function About() {
           </div>
         </section>
 
+        <PartnershipSection />
         <TeamSection />
         <CTASection />
       </main>

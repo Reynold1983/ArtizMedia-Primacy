@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin, MessageCircle, Facebook, Linkedin, Instagram } fro
 import { Button } from "@/components/ui/button";
 import { SERVICE_AREAS, PHONE_NUMBER, WHATSAPP_NUMBER, EMAIL, SERVICES } from "@/lib/constants";
 import { useLanguage } from "@/lib/language-context";
+import { PartnershipRibbon } from "@/components/partnership-section";
 
 const NAV_ITEMS = [
   { href: "/", labelKey: "nav.home" },
@@ -17,12 +18,9 @@ const NAV_ITEMS = [
 export function Footer() {
   const { t } = useLanguage();
 
-  const handleWhatsApp = () => {
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}`, "_blank");
-  };
-
   return (
     <footer className="bg-card border-t">
+      <PartnershipRibbon />
       <div className="container mx-auto px-4 py-12">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
@@ -108,14 +106,16 @@ export function Footer() {
                 <Phone className="h-4 w-4 text-primary" />
                 {PHONE_NUMBER}
               </a>
-              <button
-                onClick={handleWhatsApp}
+              <a
+                href={`https://wa.me/${WHATSAPP_NUMBER}`}
+                target="_blank"
+                rel="noopener"
                 className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
                 data-testid="footer-whatsapp"
               >
                 <MessageCircle className="h-4 w-4 text-primary" />
                 {t("cta.whatsapp")}
-              </button>
+              </a>
               <a
                 href={`mailto:${EMAIL}`}
                 className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"

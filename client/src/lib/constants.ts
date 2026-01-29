@@ -1,6 +1,11 @@
-export const PHONE_NUMBER = "+91 8589 000 111";
-export const WHATSAPP_NUMBER = "918589000111";
-export const EMAIL = "care@primacyinhomecare.com";
+export const PHONE_NUMBER = "+91 99954 44167";
+export const WHATSAPP_NUMBER = "919995444167";
+export const EMAIL = "care@primacyinhomecare.co.in";
+
+export const PARTNER_LINKS = {
+  primacyCareAustralia: "https://www.primacycare.com.au",
+  recoveryPlusSupport: "https://recoveryplussupport.com.au",
+} as const;
 
 export const SERVICES = [
   {
