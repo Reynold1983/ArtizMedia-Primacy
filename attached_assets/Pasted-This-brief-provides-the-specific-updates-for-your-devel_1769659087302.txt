@@ -1,0 +1,55 @@
+This brief provides the specific updates for your developers to align the Australian partnerships, integrate the new domain, and update the primary contact information across the digital ecosystem.
+
+Developer Update Brief: Partnership Integration & Brand Alignment
+1. Core Domain & Contact Update
+Primary Website: Transition all references from scoutkpi.biz to www.primacyinhomecare.co.in.
+
+Primary Contact Number: Update all call-to-action (CTA) buttons, headers, and contact pages to: +91 99954 44167.
+
+WhatsApp Integration: Ensure the "Chat Now" feature is linked to the new mobile number.
+
+2. The Triple-Partnership Ecosystem
+The website must now explicitly state the relationship between the three entities. Developers should create a "Global Network" or "Our Partners" section on the Home and About pages with the following logic:
+
+Primacy In-Home Care (India): The local service provider delivering Australian-standard care in Kerala.
+
+Primacy Care Australia (www.primacycare.com.au): The parent clinical governance body. Highlight the 15+ years of NDIS-registered experience in Australia.
+
+Recovery Plus Support (https://recoveryplussupport.com.au): The specialist partnering entity. This relationship focuses on Specialized Recovery and Disability Support coordination.
+
+Developer Task: > "Incorporate a 'Partnering With' ribbon in the footer or a dedicated section on the About page featuring the logos of Primacy Care Australia and Recovery Plus Support. Use the text: 'Bringing the combined expertise of Australia’s leading NDIS and Recovery specialists to India.'"
+
+3. Updated "Dignified Aging" Campaign Brief
+Incorporate the partnership strengths into the two-stage campaign:
+
+Stage 1: Hospital Transitioning & Recovery
+
+Developer Note: Link this stage to the clinical expertise of Recovery Plus Support. Emphasize "professional recovery coordination" from hospital to home.
+
+Flow: Hospital Discharge → Assessment → Care Planning (using Australian recovery protocols) → Home Support.
+
+Stage 2: Proactive Dignified Aging (The "65+ Plan")
+
+Developer Note: Link this to Primacy Care Australia’s long-term geriatric care standards.
+
+Feature: A "Dignified Aging Planning" portal where children can book a Free Assessment based on the Australian Aged Care model.
+
+4. Technical Checklist for the Rebuild
+Global Search & Replace: Remove all instances of scoutkpi.biz and old phone numbers.
+
+Canonical Redirects: If the old domain was active, set up 301 redirects to www.primacyinhomecare.co.in.
+
+Backlink Alignment: Ensure the "Partner" section includes outbound nofollow links to the Australian partner sites to build SEO authority for the Indian domain.
+
+Evergreen Content: Confirm the removal of all specific chronological dates (e.g., "Founded in 2008") to be replaced with "15+ Years of International Experience."
+
+Metadata Update: Update Meta Titles and Descriptions to reflect: "Primacy In-Home Care India | Australian Standard Healthcare in Kerala | Partnered with Primacy Care Australia & Recovery Plus Support."
+
+5. UI/UX Suggestion for Partnership Section
+Create a clean, three-column layout:
+
+Column 1: Primacy In-Home Care India (Your Logo) – Local Expertise.
+
+Column 2: Primacy Care Australia (Logo) – Clinical Governance.
+
+Column 3: Recovery Plus Support (Logo) – Specialist Recovery Partner.
