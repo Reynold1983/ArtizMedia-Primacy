@@ -1,0 +1,76 @@
+# Primacy In-Home Care Website
+
+## Overview
+
+Primacy In-Home Care is a healthcare website for an in-home care service provider operating in Kerala, India. The company is positioned as the Indian extension of Primacy Care Australia, emphasizing 15+ years of Australian healthcare expertise, NDIS registration, and AHPRA standards. The website serves both local families and NRI (Non-Resident Indian) families who need to coordinate care for elderly parents remotely.
+
+The core marketing campaign is "Dignified Aging" - positioning elder care as a proactive life-stage plan rather than a crisis response. Key features include a free 65+ assessment tool, service information, franchise opportunities, and an overseas family coordination portal.
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework**: React 18 with TypeScript
+- **Routing**: Wouter (lightweight React router)
+- **Styling**: Tailwind CSS with shadcn/ui component library
+- **State Management**: TanStack React Query for server state
+- **Form Handling**: React Hook Form with Zod validation
+- **Build Tool**: Vite with custom plugins for Replit integration
+
+### Backend Architecture
+- **Runtime**: Node.js with Express 5
+- **Language**: TypeScript with ES modules
+- **API Pattern**: RESTful JSON APIs under `/api/*` prefix
+- **Development**: Vite dev server with HMR proxied through Express
+
+### Data Layer
+- **ORM**: Drizzle ORM with PostgreSQL dialect
+- **Schema Location**: `shared/schema.ts` (shared between client and server)
+- **Validation**: Drizzle-Zod for automatic schema-to-validation generation
+- **Current Storage**: In-memory storage implementation (`MemStorage` class) with PostgreSQL-ready schema
+
+### Key Design Patterns
+- **Monorepo Structure**: Client (`client/`), server (`server/`), and shared code (`shared/`) in single repository
+- **Path Aliases**: `@/` for client source, `@shared/` for shared modules
+- **Component Architecture**: Reusable UI components in `components/ui/`, feature components at `components/` root
+- **Internationalization**: Custom language context with English/Malayalam translations
+- **Theme System**: Dark/light mode with CSS variables and Tailwind
+
+### Build System
+- **Development**: `npm run dev` runs TSX for server with Vite middleware
+- **Production**: Custom build script bundles server with esbuild, client with Vite
+- **Database**: `npm run db:push` for Drizzle schema migrations
+
+## External Dependencies
+
+### Database
+- **PostgreSQL**: Required via `DATABASE_URL` environment variable
+- **Session Store**: connect-pg-simple for Express sessions (prepared but may not be active)
+
+### Analytics
+- **Google Analytics**: Optional, configured via `VITE_GA_MEASUREMENT_ID` environment variable
+
+### UI Component Libraries
+- **Radix UI**: Full suite of accessible primitives (dialog, dropdown, tabs, etc.)
+- **Lucide React**: Icon library
+- **Embla Carousel**: For carousel components
+- **React Day Picker**: Calendar component
+
+### Form & Validation
+- **Zod**: Schema validation
+- **React Hook Form**: Form state management
+- **@hookform/resolvers**: Zod integration for React Hook Form
+
+### API Endpoints
+The server exposes three main API endpoints:
+- `POST /api/assessment` - Submit 65+ assessment requests
+- `POST /api/contact` - Submit contact form inquiries
+- `POST /api/franchise` - Submit franchise partnership inquiries
+- Corresponding `GET` endpoints for retrieving submissions
+
+### SEO & Meta
+- **React Helmet Async**: Dynamic meta tag management
+- **Structured Data**: JSON-LD for local business schema

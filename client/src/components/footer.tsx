@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { href: "/", labelKey: "nav.home" },
   { href: "/services", labelKey: "nav.services" },
   { href: "/about", labelKey: "nav.about" },
-  { href: "/packages", labelKey: "nav.packages" },
+  { href: "/dignified-aging", labelKey: "nav.dignified.aging" },
   { href: "/careers", labelKey: "nav.careers" },
   { href: "/overseas-family", labelKey: "nav.overseas" },
   { href: "/contact", labelKey: "nav.contact" },
@@ -31,8 +31,11 @@ export function Footer() {
                 <span className="text-xl font-bold text-primary-foreground">P</span>
               </div>
               <div>
-                <span className="text-lg font-bold">Primacy</span>
-                <span className="ml-1 text-sm text-muted-foreground">In-Home Care</span>
+                <div className="flex items-baseline gap-1">
+                  <span className="text-lg font-bold">Primacy</span>
+                  <span className="text-xs text-muted-foreground">Group</span>
+                </div>
+                <p className="text-xs text-muted-foreground -mt-1">Australia | India</p>
               </div>
             </Link>
             <p className="text-sm text-muted-foreground mb-4">
@@ -128,9 +131,9 @@ export function Footer() {
             </div>
 
             <div className="mt-6">
-              <Link href="/assessment">
+              <Link href="/dignified-aging#assessment">
                 <Button className="w-full" data-testid="footer-book-assessment">
-                  {t("cta.assessment")}
+                  Free 65+ Assessment
                 </Button>
               </Link>
             </div>
@@ -139,7 +142,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Primacy In-Home Care India. {t("footer.copyright")}
+            &copy; {new Date().getFullYear()} Primacy Group (Australia | India). {t("footer.copyright")}
           </p>
           <div className="flex gap-4 text-sm text-muted-foreground">
             <Link href="/privacy" className="hover:text-foreground transition-colors">

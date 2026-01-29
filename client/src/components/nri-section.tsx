@@ -87,9 +87,9 @@ export function NRISection() {
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
-              <Link href="/assessment">
+              <Link href="/dignified-aging#assessment">
                 <Button variant="outline" data-testid="button-nri-assessment">
-                  Book Assessment
+                  Free 65+ Assessment
                 </Button>
               </Link>
             </div>

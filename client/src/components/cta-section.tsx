@@ -38,9 +38,9 @@ export function CTASection({
               <p className="text-primary-foreground/80">{displaySubtitle}</p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Link href="/assessment">
+              <Link href="/dignified-aging#assessment">
                 <Button variant="secondary" size="lg" className="gap-2" data-testid="cta-compact-assessment">
-                  {t("cta.assessment")}
+                  Free 65+ Assessment
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
@@ -69,9 +69,9 @@ export function CTASection({
           <p className="text-lg text-primary-foreground/80 mb-8">{displaySubtitle}</p>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-8">
-            <Link href="/assessment">
+            <Link href="/dignified-aging#assessment">
               <Button variant="secondary" size="lg" className="w-full sm:w-auto gap-2" data-testid="cta-book-assessment">
-                {t("cta.assessment")}
+                Free 65+ Assessment
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>

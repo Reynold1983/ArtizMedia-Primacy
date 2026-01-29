@@ -31,12 +31,11 @@ const values = [
   },
 ];
 
-const milestones = [
-  { year: "2008", event: "Primacy Group established in Australia" },
-  { year: "2015", event: "AHPRA registration and NDIS provider status" },
-  { year: "2020", event: "Expansion to India with Kerala operations" },
-  { year: "2022", event: "ISO certification and digital health portal launch" },
-  { year: "2024", event: "Serving 500+ families across Kerala" },
+const achievements = [
+  { metric: "15+", label: "Years of Excellence", description: "Proven Australian healthcare experience" },
+  { metric: "NDIS", label: "Registered Provider", description: "AHPRA registration and Australian certification" },
+  { metric: "ISO", label: "Certified Quality", description: "International quality standards certification" },
+  { metric: "500+", label: "Families Served", description: "Trusted by families across Kerala" },
 ];
 
 export default function About() {
@@ -64,13 +63,13 @@ export default function About() {
                   while understanding local needs.
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  Our journey began in Australia, where we built a reputation for excellence 
-                  in disability and aged care services. Now, we're bringing that same commitment 
-                  to quality care for families in Kerala, especially those with loved ones abroad.
+                  Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, 
+                  bringing over 15 years of NDIS-registered expertise and Australian clinical governance to Kerala. 
+                  We're committed to delivering dignified care for families, especially those with loved ones abroad.
                 </p>
-                <Link href="/assessment">
+                <Link href="/dignified-aging#assessment">
                   <Button className="gap-2" data-testid="button-about-assessment">
-                    Book Free Assessment
+                    Free 65+ Assessment
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
@@ -132,28 +131,26 @@ export default function About() {
 
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4">
-            <div className="grid gap-12 lg:grid-cols-2 items-center">
-              <div>
-                <Badge variant="outline" className="mb-4">Our Journey</Badge>
-                <h2 className="text-3xl md:text-4xl font-bold mb-4">From Australia to Kerala</h2>
-                <p className="text-muted-foreground mb-8">
-                  What started as a mission to provide quality care in Australia has grown into 
-                  a cross-continental commitment to excellence, now serving families in Kerala 
-                  with the same Australian standards.
-                </p>
-              </div>
+            <div className="text-center mb-12">
+              <Badge variant="outline" className="mb-4">Our Journey</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">From Australia to Kerala</h2>
+              <p className="text-muted-foreground max-w-2xl mx-auto">
+                What started as a mission to provide quality care in Australia has grown into 
+                a cross-continental commitment to excellence, now serving families in Kerala 
+                with the same Australian standards.
+              </p>
+            </div>
 
-              <div className="relative">
-                <div className="border-l-2 border-primary/30 pl-6 space-y-8">
-                  {milestones.map((milestone, index) => (
-                    <div key={index} className="relative" data-testid={`milestone-${index}`}>
-                      <div className="absolute -left-[31px] top-0 h-4 w-4 rounded-full bg-primary" />
-                      <p className="text-sm font-semibold text-primary mb-1">{milestone.year}</p>
-                      <p className="text-muted-foreground">{milestone.event}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+              {achievements.map((achievement, index) => (
+                <Card key={index} className="text-center hover-elevate" data-testid={`achievement-${index}`}>
+                  <CardContent className="pt-6">
+                    <p className="text-3xl font-bold text-primary mb-1">{achievement.metric}</p>
+                    <p className="font-semibold mb-2">{achievement.label}</p>
+                    <p className="text-sm text-muted-foreground">{achievement.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </div>
         </section>

@@ -103,9 +103,9 @@ export default function OverseasFamily() {
                   you'll always know that your loved ones are receiving the best care possible.
                 </p>
                 <div className="flex flex-wrap gap-4">
-                  <Link href="/assessment">
+                  <Link href="/dignified-aging#assessment">
                     <Button size="lg" className="gap-2" data-testid="button-overseas-assessment">
-                      Book Free Consultation
+                      Free 65+ Assessment
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </Link>
@@ -219,9 +219,9 @@ export default function OverseasFamily() {
                   your loved one's needs and create a personalized care plan.
                 </p>
                 <div className="flex flex-col sm:flex-row justify-center gap-4">
-                  <Link href="/assessment">
+                  <Link href="/dignified-aging#assessment">
                     <Button size="lg" className="gap-2 w-full sm:w-auto" data-testid="button-schedule-consultation">
-                      Schedule Consultation
+                      Free 65+ Assessment
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </Link>

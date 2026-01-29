@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X, Phone, MessageCircle } from "lucide-react";
+import { Menu, X, Phone, MessageCircle, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { LanguageToggle } from "@/components/language-toggle";
@@ -18,7 +18,7 @@ import { cn } from "@/lib/utils";
 const NAV_ITEMS = [
   { href: "/", labelKey: "nav.home" },
   { href: "/about", labelKey: "nav.about" },
-  { href: "/packages", labelKey: "nav.packages" },
+  { href: "/dignified-aging", labelKey: "nav.dignified.aging" },
   { href: "/careers", labelKey: "nav.careers" },
   { href: "/overseas-family", labelKey: "nav.overseas" },
   { href: "/contact", labelKey: "nav.contact" },
@@ -59,8 +59,11 @@ export function Header() {
               <span className="text-xl font-bold text-primary-foreground">P</span>
             </div>
             <div className="hidden sm:block">
-              <span className="text-lg font-bold text-foreground">Primacy</span>
-              <span className="ml-1 text-sm text-muted-foreground">In-Home Care</span>
+              <div className="flex items-baseline gap-1">
+                <span className="text-lg font-bold text-foreground">Primacy</span>
+                <span className="text-xs text-muted-foreground">Group</span>
+              </div>
+              <p className="text-xs text-muted-foreground -mt-1">Australia | India</p>
             </div>
           </Link>
 
@@ -121,9 +124,16 @@ export function Header() {
           </NavigationMenu>
 
           <div className="flex items-center gap-2">
+            <Link href="/dignified-aging#assessment" className="hidden md:block">
+              <Button size="sm" className="gap-1" data-testid="button-free-assessment">
+                Free 65+ Assessment
+                <ArrowRight className="h-3 w-3" />
+              </Button>
+            </Link>
+            
             <LanguageToggle />
             
-            <div className="hidden md:flex items-center gap-2">
+            <div className="hidden xl:flex items-center gap-2">
               <Button
                 variant="ghost"
                 size="sm"
@@ -132,17 +142,7 @@ export function Header() {
                 data-testid="button-call"
               >
                 <Phone className="h-4 w-4" />
-                <span className="hidden xl:inline">{PHONE_NUMBER}</span>
-              </Button>
-              <Button
-                variant="default"
-                size="sm"
-                onClick={handleWhatsApp}
-                className="gap-2"
-                data-testid="button-whatsapp"
-              >
-                <MessageCircle className="h-4 w-4" />
-                <span className="hidden xl:inline">{t("cta.whatsapp")}</span>
+                <span>{PHONE_NUMBER}</span>
               </Button>
             </div>
 
@@ -197,15 +197,23 @@ export function Header() {
                 {t(link.labelKey)}
               </button>
             ))}
-            <div className="flex gap-2 mt-4 pt-4 border-t">
-              <Button variant="outline" size="sm" onClick={handleCall} className="flex-1 gap-2">
-                <Phone className="h-4 w-4" />
-                {t("cta.call")}
-              </Button>
-              <Button variant="default" size="sm" onClick={handleWhatsApp} className="flex-1 gap-2">
-                <MessageCircle className="h-4 w-4" />
-                {t("cta.whatsapp")}
-              </Button>
+            <div className="mt-4 pt-4 border-t">
+              <Link href="/dignified-aging#assessment">
+                <Button className="w-full gap-2 mb-3" data-testid="mobile-free-assessment">
+                  Free 65+ Assessment
+                  <ArrowRight className="h-4 w-4" />
+                </Button>
+              </Link>
+              <div className="flex gap-2">
+                <Button variant="outline" size="sm" onClick={handleCall} className="flex-1 gap-2">
+                  <Phone className="h-4 w-4" />
+                  {t("cta.call")}
+                </Button>
+                <Button variant="default" size="sm" onClick={handleWhatsApp} className="flex-1 gap-2">
+                  <MessageCircle className="h-4 w-4" />
+                  {t("cta.whatsapp")}
+                </Button>
+              </div>
             </div>
           </nav>
         </div>
