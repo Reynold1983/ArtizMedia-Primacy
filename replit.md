@@ -29,6 +29,16 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **SEO Metadata**: Updated across pages to include partnership messaging and NDIS keywords
 - **Partner Links**: External links use `rel="noopener nofollow"` for SEO best practices
 
+### World-Class Enhancements (February 2026)
+- **Scroll Animations**: Intersection Observer-based fade-in/slide-up animations on all major sections (ScrollReveal, StaggerChildren components)
+- **Floating WhatsApp Button**: Fixed bottom-right with pulse animation and auto-tooltip for instant contact
+- **Animated Counters**: Stats count up when scrolled into view (e.g., "15+" on About page)
+- **FAQ Section**: 8-question accordion on Dignified Aging page with structured FAQ schema
+- **Structured Data (JSON-LD)**: MedicalOrganization, HomeHealthCareService, and FAQPage schemas for rich Google results
+- **Back-to-Top Button**: Smooth scroll, appears after 500px scroll depth
+- **SEO Files**: sitemap.xml and robots.txt in client/public/ for search engine crawling
+- **ISO Certification Removed**: Replaced with NDIS Registered badge throughout
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.

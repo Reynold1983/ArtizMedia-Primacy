@@ -7,6 +7,8 @@ import { SEOHead } from "@/components/seo-head";
 import { TeamSection } from "@/components/team-section";
 import { CTASection } from "@/components/cta-section";
 import { PartnershipSection } from "@/components/partnership-section";
+import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
+import { AnimatedCounter } from "@/components/animated-counter";
 import teamImage from "@/assets/images/team.jpg";
 
 const values = [
@@ -52,6 +54,7 @@ export default function About() {
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
           <div className="container mx-auto px-4 relative">
             <div className="grid gap-12 lg:grid-cols-2 items-center">
+              <ScrollReveal variant="fade-right">
               <div>
                 <Badge variant="outline" className="mb-4">About Us</Badge>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -74,7 +77,9 @@ export default function About() {
                   </Button>
                 </Link>
               </div>
+              </ScrollReveal>
 
+              <ScrollReveal variant="fade-left" delay={200}>
               <div className="relative">
                 <div className="aspect-[4/3] rounded-lg overflow-hidden">
                   <img
@@ -90,19 +95,21 @@ export default function About() {
                         <Award className="h-6 w-6 text-primary" />
                       </div>
                       <div>
-                        <p className="text-2xl font-bold">15+</p>
+                        <p className="text-2xl font-bold"><AnimatedCounter end={15} suffix="+" /></p>
                         <p className="text-sm text-muted-foreground">Years Experience</p>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
               </div>
+              </ScrollReveal>
             </div>
           </div>
         </section>
 
         <section className="py-16 md:py-24 bg-muted/30">
           <div className="container mx-auto px-4">
+            <ScrollReveal variant="fade-up">
             <div className="text-center mb-12">
               <Badge variant="outline" className="mb-4">Our Values</Badge>
               <h2 className="text-3xl md:text-4xl font-bold mb-4">What Guides Us</h2>
@@ -110,8 +117,9 @@ export default function About() {
                 Our core values shape every interaction, every care plan, and every decision we make.
               </p>
             </div>
+            </ScrollReveal>
 
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <StaggerChildren staggerDelay={120} className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
               {values.map((value, index) => (
                 <Card key={index} className="text-center hover-elevate" data-testid={`value-card-${index}`}>
                   <CardContent className="pt-6">
@@ -125,12 +133,13 @@ export default function About() {
                   </CardContent>
                 </Card>
               ))}
-            </div>
+            </StaggerChildren>
           </div>
         </section>
 
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4">
+            <ScrollReveal variant="fade-up">
             <div className="text-center mb-12">
               <Badge variant="outline" className="mb-4">Our Journey</Badge>
               <h2 className="text-3xl md:text-4xl font-bold mb-4">From Australia to Kerala</h2>
@@ -140,8 +149,9 @@ export default function About() {
                 with the same Australian standards.
               </p>
             </div>
+            </ScrollReveal>
 
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <StaggerChildren staggerDelay={120} className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
               {achievements.map((achievement, index) => (
                 <Card key={index} className="text-center hover-elevate" data-testid={`achievement-${index}`}>
                   <CardContent className="pt-6">
@@ -151,7 +161,7 @@ export default function About() {
                   </CardContent>
                 </Card>
               ))}
-            </div>
+            </StaggerChildren>
           </div>
         </section>
 

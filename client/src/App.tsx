@@ -10,6 +10,8 @@ import { LanguageProvider } from "@/lib/language-context";
 import { SmartBanner } from "@/components/smart-banner";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { FloatingWhatsApp } from "@/components/floating-whatsapp";
+import { BackToTop } from "@/components/back-to-top";
 import { initGA } from "@/lib/analytics";
 import { useAnalytics } from "@/hooks/use-analytics";
 import Home from "@/pages/home";
@@ -63,6 +65,8 @@ function App() {
                 </div>
                 <Footer />
               </div>
+              <FloatingWhatsApp />
+              <BackToTop />
               <Toaster />
             </TooltipProvider>
           </QueryClientProvider>

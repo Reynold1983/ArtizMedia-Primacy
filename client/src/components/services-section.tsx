@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { SERVICES } from "@/lib/constants";
+import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
 
 const iconMap = {
   Home,
@@ -25,17 +26,19 @@ export function ServicesSection({ showAll = false, title, subtitle }: ServicesSe
   return (
     <section className="py-16 md:py-24">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <Badge variant="outline" className="mb-4">Our Services</Badge>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            {title || "Comprehensive Care Solutions"}
-          </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            {subtitle || "From daily assistance to specialized medical care, we provide a full spectrum of in-home healthcare services tailored to your needs."}
-          </p>
-        </div>
+        <ScrollReveal variant="fade-up">
+          <div className="text-center mb-12">
+            <Badge variant="outline" className="mb-4">Our Services</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              {title || "Comprehensive Care Solutions"}
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              {subtitle || "From daily assistance to specialized medical care, we provide a full spectrum of in-home healthcare services tailored to your needs."}
+            </p>
+          </div>
+        </ScrollReveal>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <StaggerChildren staggerDelay={120} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {displayServices.map((service) => {
             const Icon = iconMap[service.icon as keyof typeof iconMap];
             return (
@@ -78,7 +81,7 @@ export function ServicesSection({ showAll = false, title, subtitle }: ServicesSe
               </Card>
             );
           })}
-        </div>
+        </StaggerChildren>
 
         {!showAll && (
           <div className="text-center mt-12">

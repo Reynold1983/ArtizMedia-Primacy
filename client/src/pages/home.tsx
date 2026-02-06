@@ -1,4 +1,5 @@
 import { SEOHead } from "@/components/seo-head";
+import { StructuredData } from "@/components/structured-data";
 import { HeroSection } from "@/components/hero-section";
 import { TrustBadges } from "@/components/trust-badges";
 import { ServicesSection } from "@/components/services-section";
@@ -16,6 +17,8 @@ export default function Home() {
         description="Primacy In-Home Care India | Australian Standard Healthcare in Kerala | Partnered with Primacy Care Australia & Recovery Plus Support. 15+ years NDIS experience."
         keywords="home care Kerala, in-home nursing Kottayam, elderly care Ernakulam, palliative care India, Australian standard healthcare, NRI family care, NDIS, Primacy Care Australia"
       />
+      <StructuredData type="organization" />
+      <StructuredData type="localBusiness" />
       <main>
         <HeroSection />
         <TrustBadges />

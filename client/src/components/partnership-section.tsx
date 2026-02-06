@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { MapPin, Shield, Heart } from "lucide-react";
 import { PARTNER_LINKS } from "@/lib/constants";
+import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
 
 const partners = [
   {
@@ -33,19 +34,21 @@ export function PartnershipSection() {
   return (
     <section className="py-16 md:py-24 bg-muted/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <span className="inline-block px-3 py-1 text-sm font-medium bg-primary/10 text-primary rounded-full mb-4">
-            Global Network
-          </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            The Triple-Partnership Ecosystem
-          </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            Bringing the combined expertise of Australia's leading NDIS and Recovery specialists to India.
-          </p>
-        </div>
+        <ScrollReveal variant="fade-up">
+          <div className="text-center mb-12">
+            <span className="inline-block px-3 py-1 text-sm font-medium bg-primary/10 text-primary rounded-full mb-4">
+              Global Network
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              The Triple-Partnership Ecosystem
+            </h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Bringing the combined expertise of Australia's leading NDIS and Recovery specialists to India.
+            </p>
+          </div>
+        </ScrollReveal>
 
-        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <StaggerChildren staggerDelay={150} className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {partners.map((partner) => {
             const Icon = partner.icon;
             const content = (
@@ -91,7 +94,7 @@ export function PartnershipSection() {
 
             return <div key={partner.name}>{content}</div>;
           })}
-        </div>
+        </StaggerChildren>
       </div>
     </section>
   );

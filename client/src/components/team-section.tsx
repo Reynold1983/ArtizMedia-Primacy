@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { TEAM_MEMBERS, VERIFICATION_STEPS } from "@/lib/constants";
 import { BadgeCheck, Shield } from "lucide-react";
+import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
 import doctorImage from "@/assets/images/doctor-1.jpg";
 import nurse1Image from "@/assets/images/nurse-1.jpg";
 import nurse2Image from "@/assets/images/nurse-2.jpg";
@@ -17,17 +18,19 @@ export function TeamSection() {
   return (
     <section className="py-16 md:py-24 bg-muted/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <Badge variant="outline" className="mb-4">Our Team</Badge>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Meet Your Care Experts
-          </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Our team of qualified professionals brings Australian healthcare standards to Kerala, ensuring your loved ones receive the best possible care.
-          </p>
-        </div>
+        <ScrollReveal variant="fade-up">
+          <div className="text-center mb-12">
+            <Badge variant="outline" className="mb-4">Our Team</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Meet Your Care Experts
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Our team of qualified professionals brings Australian healthcare standards to Kerala, ensuring your loved ones receive the best possible care.
+            </p>
+          </div>
+        </ScrollReveal>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mb-16">
+        <StaggerChildren staggerDelay={150} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mb-16">
           {TEAM_MEMBERS.map((member, index) => (
             <Card key={index} className="overflow-hidden hover-elevate" data-testid={`team-member-${index}`}>
               <div className="aspect-[4/3] relative">
@@ -51,7 +54,7 @@ export function TeamSection() {
               </CardContent>
             </Card>
           ))}
-        </div>
+        </StaggerChildren>
 
         <div className="bg-card rounded-lg p-8 border">
           <div className="text-center mb-8">

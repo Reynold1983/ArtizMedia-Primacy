@@ -22,12 +22,15 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { ScrollReveal } from "@/components/scroll-reveal";
 import { SEOHead } from "@/components/seo-head";
+import { StructuredData } from "@/components/structured-data";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import {
@@ -77,6 +80,41 @@ const stage1Steps = [
     icon: RefreshCw,
     title: "Re-Assessment",
     description: "Monthly audits to update care plans based on recovery or changing needs.",
+  },
+];
+
+const faqs = [
+  {
+    question: "What is the Dignified Aging Plan?",
+    answer: "The Dignified Aging Plan is a proactive care framework based on Australian Aged Care standards. Rather than waiting for a health crisis, it helps families create a comprehensive care roadmap for parents aged 65+, including health baseline assessments, home safety evaluations, and ongoing monitoring."
+  },
+  {
+    question: "Who is this service designed for?",
+    answer: "This service is designed for adult children who want to ensure their aging parents receive professional, dignified care. It's especially valuable for NRI families living abroad who need reliable care coordination for their parents in Kerala."
+  },
+  {
+    question: "What does the free 65+ assessment include?",
+    answer: "The free assessment includes a comprehensive health baseline evaluation, home safety audit, care needs projection, emergency preparedness review, and a personalized care recommendation. Our care coordinator will contact you within 24 hours of submission."
+  },
+  {
+    question: "How is Primacy connected to Australian healthcare?",
+    answer: "Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, bringing over 15 years of NDIS-registered expertise. Our clinical governance, training protocols, and quality standards are all based on Australian healthcare frameworks."
+  },
+  {
+    question: "What areas in Kerala do you serve?",
+    answer: "We currently serve Kottayam, Ernakulam, Thrissur, Alappuzha, Idukki, and Pathanamthitta districts. We're expanding to cover more areas across Kerala."
+  },
+  {
+    question: "How do NRI families stay updated on their parents' care?",
+    answer: "We provide a digital health portal with real-time updates, scheduled video consultations, regular health reports, and 24/7 emergency support. NRI families can stay connected with every aspect of their parents' care from anywhere in the world."
+  },
+  {
+    question: "What qualifications do your caregivers have?",
+    answer: "All our caregivers undergo a rigorous 4-step verification process including identity verification, police clearance, medical fitness certification, and character reference checks. Our nursing staff are trained to AHPRA (Australian Health Practitioner Regulation Agency) standards."
+  },
+  {
+    question: "What is the difference between Stage 1 and Stage 2?",
+    answer: "Stage 1 (Transition Bridge) is for families dealing with an immediate need, such as hospital-to-home transition after surgery or illness. Stage 2 (Proactive Planning) is the recommended path for families who want to plan ahead for their parents' care needs before a crisis occurs."
   },
 ];
 
@@ -150,71 +188,77 @@ export default function DignifiedAging() {
         keywords="dignified aging, 65+ care planning, elderly care plans, senior care India, proactive aging, Australian healthcare Kerala, NDIS, Primacy Care Australia, Recovery Plus Support"
         canonicalPath="/dignified-aging"
       />
+      <StructuredData type="faqPage" faqs={faqs} />
       <main>
         <section className="relative py-16 md:py-24 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
           <div className="container mx-auto px-4 relative">
-            <div className="max-w-3xl mx-auto text-center">
-              <Badge variant="outline" className="mb-4">The Dignified Aging Journey</Badge>
-              <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Plan Your Parents' Future with{" "}
-                <span className="text-primary">Dignity & Care</span>
-              </h1>
-              <p className="text-lg text-muted-foreground mb-8">
-                You planned your child's education. Now professionally plan your parents' 
-                later years with Australian-standard clinical governance and 15+ years 
-                of proven expertise.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#assessment">
-                  <Button size="lg" className="gap-2" data-testid="button-hero-assessment">
-                    Free 65+ Assessment
-                    <ArrowRight className="h-4 w-4" />
+            <ScrollReveal variant="fade-up">
+              <div className="max-w-3xl mx-auto text-center">
+                <Badge variant="outline" className="mb-4">The Dignified Aging Journey</Badge>
+                <h1 className="text-4xl md:text-5xl font-bold mb-6">
+                  Plan Your Parents' Future with{" "}
+                  <span className="text-primary">Dignity & Care</span>
+                </h1>
+                <p className="text-lg text-muted-foreground mb-8">
+                  You planned your child's education. Now professionally plan your parents' 
+                  later years with Australian-standard clinical governance and 15+ years 
+                  of proven expertise.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <a href="#assessment">
+                    <Button size="lg" className="gap-2" data-testid="button-hero-assessment">
+                      Free 65+ Assessment
+                      <ArrowRight className="h-4 w-4" />
+                    </Button>
+                  </a>
+                  <Button size="lg" variant="outline" onClick={() => setActiveTab("stage1")} data-testid="button-explore-stages">
+                    Explore Care Stages
                   </Button>
-                </a>
-                <Button size="lg" variant="outline" onClick={() => setActiveTab("stage1")} data-testid="button-explore-stages">
-                  Explore Care Stages
-                </Button>
+                </div>
               </div>
-            </div>
+            </ScrollReveal>
           </div>
         </section>
 
         <section className="py-12 md:py-16 bg-muted/30">
           <div className="container mx-auto px-4">
             <div className="grid gap-12 lg:grid-cols-2 items-center">
-              <div>
-                <Badge variant="secondary" className="mb-4">The Philosophy</Badge>
-                <h2 className="text-3xl font-bold mb-6">
-                  From Crisis Response to Life-Stage Planning
-                </h2>
-                <div className="grid gap-6 md:grid-cols-2">
-                  <Card>
-                    <CardContent className="pt-6">
-                      <div className="flex items-center gap-3 mb-3">
-                        <GraduationCap className="h-6 w-6 text-primary" />
-                        <h3 className="font-semibold">Childhood Planning</h3>
-                      </div>
-                      <p className="text-sm text-muted-foreground">
-                        You carefully planned schools, coaching, college, and career preparation 
-                        for your children's future success.
-                      </p>
-                    </CardContent>
-                  </Card>
-                  <Card className="border-primary">
-                    <CardContent className="pt-6">
-                      <div className="flex items-center gap-3 mb-3">
-                        <Heart className="h-6 w-6 text-primary" />
-                        <h3 className="font-semibold">Senior Planning</h3>
-                      </div>
-                      <p className="text-sm text-muted-foreground">
-                        Now it's time to professionally plan your parents' care, health 
-                        monitoring, and quality of life for their golden years.
-                      </p>
-                    </CardContent>
-                  </Card>
+              <ScrollReveal variant="fade-right">
+                <div>
+                  <Badge variant="secondary" className="mb-4">The Philosophy</Badge>
+                  <h2 className="text-3xl font-bold mb-6">
+                    From Crisis Response to Life-Stage Planning
+                  </h2>
+                  <div className="grid gap-6 md:grid-cols-2">
+                    <Card>
+                      <CardContent className="pt-6">
+                        <div className="flex items-center gap-3 mb-3">
+                          <GraduationCap className="h-6 w-6 text-primary" />
+                          <h3 className="font-semibold">Childhood Planning</h3>
+                        </div>
+                        <p className="text-sm text-muted-foreground">
+                          You carefully planned schools, coaching, college, and career preparation 
+                          for your children's future success.
+                        </p>
+                      </CardContent>
+                    </Card>
+                    <Card className="border-primary">
+                      <CardContent className="pt-6">
+                        <div className="flex items-center gap-3 mb-3">
+                          <Heart className="h-6 w-6 text-primary" />
+                          <h3 className="font-semibold">Senior Planning</h3>
+                        </div>
+                        <p className="text-sm text-muted-foreground">
+                          Now it's time to professionally plan your parents' care, health 
+                          monitoring, and quality of life for their golden years.
+                        </p>
+                      </CardContent>
+                    </Card>
+                  </div>
                 </div>
-              </div>
+              </ScrollReveal>
+              <ScrollReveal variant="fade-left" delay={200}>
               <div className="space-y-4">
                 {[
                   { icon: Shield, text: "NDIS-registered expertise from Australia" },
@@ -230,23 +274,27 @@ export default function DignifiedAging() {
                   </div>
                 ))}
               </div>
+              </ScrollReveal>
             </div>
           </div>
         </section>
 
         <section className="py-12 md:py-16">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <Badge variant="outline" className="mb-4">The Stages</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Two Pathways to Dignified Care
-              </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Whether you're responding to an immediate need or planning proactively, 
-                we have the right pathway for your family.
-              </p>
-            </div>
+            <ScrollReveal variant="fade-up">
+              <div className="text-center mb-12">
+                <Badge variant="outline" className="mb-4">The Stages</Badge>
+                <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                  Two Pathways to Dignified Care
+                </h2>
+                <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                  Whether you're responding to an immediate need or planning proactively, 
+                  we have the right pathway for your family.
+                </p>
+              </div>
+            </ScrollReveal>
 
+            <ScrollReveal variant="fade-up" delay={200}>
             <Tabs value={activeTab} onValueChange={setActiveTab} className="max-w-4xl mx-auto">
               <TabsList className="grid w-full grid-cols-2 mb-8">
                 <TabsTrigger value="stage1" data-testid="tab-stage1">
@@ -349,22 +397,26 @@ export default function DignifiedAging() {
                 </Card>
               </TabsContent>
             </Tabs>
+            </ScrollReveal>
           </div>
         </section>
 
         <section className="py-12 md:py-16 bg-muted/30">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center mb-12">
-              <Badge variant="outline" className="mb-4">The Australian Edge</Badge>
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Australian Standards, Kerala Care
-              </h2>
-              <p className="text-muted-foreground">
-                Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, 
-                bringing over 15 years of NDIS-registered expertise and Australian clinical governance to Kerala.
-              </p>
-            </div>
+            <ScrollReveal variant="fade-up">
+              <div className="max-w-3xl mx-auto text-center mb-12">
+                <Badge variant="outline" className="mb-4">The Australian Edge</Badge>
+                <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                  Australian Standards, Kerala Care
+                </h2>
+                <p className="text-muted-foreground">
+                  Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, 
+                  bringing over 15 years of NDIS-registered expertise and Australian clinical governance to Kerala.
+                </p>
+              </div>
+            </ScrollReveal>
 
+            <ScrollReveal variant="fade-up" delay={200}>
             <div className="grid gap-6 md:grid-cols-3">
               {[
                 {
@@ -393,23 +445,60 @@ export default function DignifiedAging() {
                 </Card>
               ))}
             </div>
+            </ScrollReveal>
+          </div>
+        </section>
+
+        <section className="py-12 md:py-16">
+          <div className="container mx-auto px-4">
+            <ScrollReveal variant="fade-up">
+              <div className="text-center mb-12">
+                <Badge variant="outline" className="mb-4">Common Questions</Badge>
+                <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                  Frequently Asked Questions
+                </h2>
+                <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                  Everything you need to know about our Dignified Aging plans and services.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal variant="fade-up" delay={150}>
+              <div className="max-w-3xl mx-auto">
+                <Accordion type="single" collapsible className="space-y-3">
+                  {faqs.map((faq, index) => (
+                    <AccordionItem key={index} value={`faq-${index}`} className="border rounded-md px-4" data-testid={`faq-item-${index}`}>
+                      <AccordionTrigger className="text-left font-medium" data-testid={`faq-trigger-${index}`}>
+                        {faq.question}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-muted-foreground">
+                        {faq.answer}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              </div>
+            </ScrollReveal>
           </div>
         </section>
 
         <section id="assessment" className="py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto">
-              <div className="text-center mb-8">
-                <Badge variant="outline" className="mb-4">Free Assessment</Badge>
-                <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  65+ Dignified Aging Assessment
-                </h2>
-                <p className="text-muted-foreground">
-                  Complete this form and our care coordinator will contact you within 
-                  24 hours to schedule a comprehensive assessment.
-                </p>
-              </div>
+              <ScrollReveal variant="fade-up">
+                <div className="text-center mb-8">
+                  <Badge variant="outline" className="mb-4">Free Assessment</Badge>
+                  <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                    65+ Dignified Aging Assessment
+                  </h2>
+                  <p className="text-muted-foreground">
+                    Complete this form and our care coordinator will contact you within 
+                    24 hours to schedule a comprehensive assessment.
+                  </p>
+                </div>
+              </ScrollReveal>
 
+              <ScrollReveal variant="fade-up" delay={150}>
               <Card>
                 <CardContent className="pt-6">
                   <Form {...form}>
@@ -586,6 +675,7 @@ export default function DignifiedAging() {
                   </Form>
                 </CardContent>
               </Card>
+              </ScrollReveal>
             </div>
           </div>
         </section>

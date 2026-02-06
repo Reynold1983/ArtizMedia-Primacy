@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import nriFamilyImage from "@/assets/images/nri-family.jpg";
+import { ScrollReveal } from "@/components/scroll-reveal";
 
 const features = [
   {
@@ -57,15 +58,18 @@ export function NRISection() {
           </div>
 
           <div>
-            <Badge variant="outline" className="mb-4">For NRI Families</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Stay Connected, Stay Informed
-            </h2>
-            <p className="text-lg text-muted-foreground mb-8">
-              Living abroad shouldn't mean being disconnected from your parents' care. 
-              Our Bridge Care service keeps you involved in every aspect of their wellbeing.
-            </p>
+            <ScrollReveal variant="fade-up">
+              <Badge variant="outline" className="mb-4">For NRI Families</Badge>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                Stay Connected, Stay Informed
+              </h2>
+              <p className="text-lg text-muted-foreground mb-8">
+                Living abroad shouldn't mean being disconnected from your parents' care. 
+                Our Bridge Care service keeps you involved in every aspect of their wellbeing.
+              </p>
+            </ScrollReveal>
 
+            <ScrollReveal variant="fade-up" delay={200}>
             <div className="grid gap-4 sm:grid-cols-2 mb-8">
               {features.map((feature, index) => (
                 <div key={index} className="flex gap-3" data-testid={`nri-feature-${index}`}>
@@ -79,6 +83,7 @@ export function NRISection() {
                 </div>
               ))}
             </div>
+            </ScrollReveal>
 
             <div className="flex flex-wrap gap-4">
               <Link href="/overseas-family">
