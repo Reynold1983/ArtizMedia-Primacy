@@ -161,7 +161,7 @@ export const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
-  { href: "/dignified-aging", label: "Dignified Aging Plans" },
+  { href: "/dignified-aging", label: "Dignified Aging" },
   { href: "/careers", label: "Careers" },
   { href: "/overseas-family", label: "Overseas Family" },
   { href: "/contact", label: "Contact" },

@@ -10,7 +10,7 @@ export default function Packages() {
 
   return (
     <div className="container mx-auto px-4 py-24 text-center">
-      <p className="text-muted-foreground">Redirecting to Dignified Aging Plans...</p>
+      <p className="text-muted-foreground">Redirecting to Dignified Aging...</p>
     </div>
   );
 }

@@ -11,8 +11,8 @@ export function SmartBanner() {
   return (
     <div className="relative bg-primary text-primary-foreground py-2 px-4">
       <div className="container mx-auto flex items-center justify-center gap-2 text-center text-sm">
-        <span className="hidden sm:inline">Planning for your parents' 65+ journey? Book a Free Dignified Aging Assessment Today.</span>
-        <span className="sm:hidden">65+ Care Planning?</span>
+        <span className="hidden sm:inline">Planning your parents' Golden Era? Book a Free Golden Era Assessment Today.</span>
+        <span className="sm:hidden">Golden Era Planning?</span>
         <Link href="/dignified-aging#assessment">
           <Button 
             variant="secondary" 
@@ -20,7 +20,7 @@ export function SmartBanner() {
             className="gap-1 h-7 text-xs"
             data-testid="banner-cta"
           >
-            Free 65+ Assessment
+            Free Golden Era Assessment
             <ArrowRight className="h-3 w-3" />
           </Button>
         </Link>

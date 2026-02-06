@@ -94,7 +94,7 @@ export function NRISection() {
               </Link>
               <Link href="/dignified-aging#assessment">
                 <Button variant="outline" data-testid="button-nri-assessment">
-                  Free 65+ Assessment
+                  Free Golden Era Assessment
                 </Button>
               </Link>
             </div>

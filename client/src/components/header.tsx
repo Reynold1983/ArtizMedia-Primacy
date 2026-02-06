@@ -126,7 +126,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <Link href="/dignified-aging#assessment" className="hidden md:block">
               <Button size="sm" className="gap-1" data-testid="button-free-assessment">
-                Free 65+ Assessment
+                Free Golden Era Assessment
                 <ArrowRight className="h-3 w-3" />
               </Button>
             </Link>
@@ -200,7 +200,7 @@ export function Header() {
             <div className="mt-4 pt-4 border-t">
               <Link href="/dignified-aging#assessment">
                 <Button className="w-full gap-2 mb-3" data-testid="mobile-free-assessment">
-                  Free 65+ Assessment
+                  Free Golden Era Assessment
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>

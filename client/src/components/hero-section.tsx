@@ -46,7 +46,7 @@ export function HeroSection() {
           <div className="flex flex-col sm:flex-row gap-4 mb-8">
             <Link href="/dignified-aging#assessment">
               <Button size="lg" className="w-full sm:w-auto gap-2" data-testid="button-hero-assessment">
-                Free 65+ Assessment
+                Free Golden Era Assessment
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>

@@ -13,7 +13,7 @@ export function StructuredData({ type = "organization", faqs }: StructuredDataPr
     name: "Primacy In-Home Care",
     url: "https://primacyinhomecare.co.in",
     logo: "https://primacyinhomecare.co.in/favicon.png",
-    description: "Australian standard in-home healthcare services in Kerala, India. Partnered with Primacy Care Australia and Recovery Plus Support.",
+    description: "Dignified Aging and Golden Era care planning for 65+ parents. Australian standard in-home healthcare in Kerala, India. Partnered with Primacy Care Australia and Recovery Plus Support.",
     telephone: PHONE_NUMBER,
     email: EMAIL,
     address: {

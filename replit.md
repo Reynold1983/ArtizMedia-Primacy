@@ -39,6 +39,16 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **SEO Files**: sitemap.xml and robots.txt in client/public/ for search engine crawling
 - **ISO Certification Removed**: Replaced with NDIS Registered badge throughout
 
+### Golden Era Content Update (February 2026)
+- **Emotional Narrative**: Dignified Aging page rewritten with "Golden Era" emotional copy - "Our parents gave us everything...now plan their Golden Era"
+- **Stream Rename**: "Stage 1/Stage 2" renamed to "Stream 1: Immediate Care" and "Stream 2: Golden Era Assessment & Future Care Planning"
+- **Stream 1 Content**: Crisis intervention, hospital discharge, recovery support, loss of mobility, intensive family support with Purpose section
+- **Stream 2 Content**: Comprehensive assessments, lifestyle reviews, early identification, personalised care roadmaps, ongoing guidance with Purpose section
+- **Gratitude Section**: "One Moment of Gratitude. One Professional Plan." emotional closing section before assessment form
+- **CTA Standardization**: All CTAs site-wide updated to "Free Golden Era Assessment"
+- **FAQ Updated**: 8 questions rewritten with Golden Era and stream terminology
+- **Navigation**: "Dignified Aging Plans" simplified to "Dignified Aging"
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
