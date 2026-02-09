@@ -24,6 +24,8 @@ import OverseasFamily from "@/pages/overseas-family";
 import Contact from "@/pages/contact";
 import Assessment from "@/pages/assessment";
 import Franchise from "@/pages/franchise";
+import Privacy from "@/pages/privacy";
+import Terms from "@/pages/terms";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -41,6 +43,8 @@ function Router() {
       <Route path="/contact" component={Contact} />
       <Route path="/assessment" component={Assessment} />
       <Route path="/franchise" component={Franchise} />
+      <Route path="/privacy" component={Privacy} />
+      <Route path="/terms" component={Terms} />
       <Route component={NotFound} />
     </Switch>
   );
