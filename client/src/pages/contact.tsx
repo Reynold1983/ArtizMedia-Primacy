@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { SEOHead } from "@/components/seo-head";
+import { StructuredData } from "@/components/structured-data";
 import { useToast } from "@/hooks/use-toast";
 import { insertContactSchema, type InsertContact } from "@shared/schema";
 import { apiRequest } from "@/lib/queryClient";
@@ -74,6 +75,7 @@ export default function Contact() {
         keywords="contact Primacy, home care inquiry Kerala, healthcare helpline, home nursing contact"
         canonicalPath="/contact"
       />
+      <StructuredData type="localBusiness" />
       <main>
         <section className="relative py-16 md:py-24 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />

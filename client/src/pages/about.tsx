@@ -16,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { SEOHead } from "@/components/seo-head";
+import { StructuredData } from "@/components/structured-data";
 import { PartnershipSection } from "@/components/partnership-section";
 import { TeamSection } from "@/components/team-section";
 import { CTASection } from "@/components/cta-section";
@@ -112,6 +113,7 @@ export default function About() {
         keywords="about Primacy, home care company Kerala, Australian healthcare India, elderly care provider, dignified aging, SIL, immediate care, care planning, Primacy Care Australia"
         canonicalPath="/about"
       />
+      <StructuredData type="organization" />
       <main>
         {/* SECTION 1: HERO / INTRODUCTION */}
         <section className="relative py-16 md:py-28 overflow-hidden" data-testid="section-hero">

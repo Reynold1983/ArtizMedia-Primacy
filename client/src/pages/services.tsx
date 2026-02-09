@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { SEOHead } from "@/components/seo-head";
+import { StructuredData } from "@/components/structured-data";
 import { SERVICES } from "@/lib/constants";
 import { CTASection } from "@/components/cta-section";
 import { useLanguage } from "@/lib/language-context";
@@ -55,6 +56,7 @@ export default function Services() {
         keywords="home nursing Kerala, palliative care India, physiotherapy home visit, elderly care services, post-surgery care, stroke rehabilitation"
         canonicalPath="/services"
       />
+      <StructuredData type="localBusiness" />
       <main>
         <section className="relative py-16 md:py-24 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />

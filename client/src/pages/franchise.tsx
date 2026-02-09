@@ -13,6 +13,7 @@ import { useToast } from "@/hooks/use-toast";
 import { insertFranchiseSchema, type InsertFranchise } from "@shared/schema";
 import { apiRequest } from "@/lib/queryClient";
 import { PHONE_NUMBER, EMAIL } from "@/lib/constants";
+import { useLanguage } from "@/lib/language-context";
 import {
   Form,
   FormControl,
@@ -21,24 +22,6 @@ import {
   FormLabel,
   FormMessage,
 } from "@/components/ui/form";
-
-const benefits = [
-  {
-    icon: TrendingUp,
-    title: "Growing Market",
-    description: "Tap into India's rapidly expanding home healthcare market worth $6+ billion.",
-  },
-  {
-    icon: Award,
-    title: "Proven Model",
-    description: "Leverage our 15+ years of Australian healthcare expertise and established processes.",
-  },
-  {
-    icon: Users,
-    title: "Complete Support",
-    description: "Training, marketing, operations support, and technology platform included.",
-  },
-];
 
 const territories = [
   "Thiruvananthapuram",
@@ -61,6 +44,25 @@ const investmentLevels = [
 
 export default function Franchise() {
   const { toast } = useToast();
+  const { t } = useLanguage();
+
+  const benefits = [
+    {
+      icon: TrendingUp,
+      title: t("franchise.benefit.1.title"),
+      description: t("franchise.benefit.1.desc"),
+    },
+    {
+      icon: Award,
+      title: t("franchise.benefit.2.title"),
+      description: t("franchise.benefit.2.desc"),
+    },
+    {
+      icon: Users,
+      title: t("franchise.benefit.3.title"),
+      description: t("franchise.benefit.3.desc"),
+    },
+  ];
 
   const form = useForm<InsertFranchise>({
     resolver: zodResolver(insertFranchiseSchema),
@@ -82,15 +84,15 @@ export default function Franchise() {
     },
     onSuccess: () => {
       toast({
-        title: "Inquiry Submitted!",
-        description: "Our franchise team will contact you within 48 hours.",
+        title: t("franchise.toast.success.title"),
+        description: t("franchise.toast.success.desc"),
       });
       form.reset();
     },
     onError: (error: Error) => {
       toast({
-        title: "Submission Failed",
-        description: error.message || "Please try again or contact us directly.",
+        title: t("franchise.toast.error.title"),
+        description: error.message || t("franchise.toast.error.desc"),
         variant: "destructive",
       });
     },
@@ -113,13 +115,12 @@ export default function Franchise() {
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
           <div className="container mx-auto px-4 relative">
             <div className="text-center max-w-3xl mx-auto">
-              <Badge variant="outline" className="mb-4">Franchise Opportunity</Badge>
+              <Badge variant="outline" className="mb-4">{t("franchise.badge")}</Badge>
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Partner with Primacy
+                {t("franchise.title")}
               </h1>
               <p className="text-lg text-muted-foreground">
-                Join India's fastest-growing home healthcare network. Bring Australian-standard 
-                care to your region with our proven franchise model.
+                {t("franchise.subtitle")}
               </p>
             </div>
           </div>
@@ -149,18 +150,18 @@ export default function Franchise() {
           <div className="container mx-auto px-4">
             <div className="grid gap-8 lg:grid-cols-2 items-start">
               <div>
-                <h2 className="text-3xl font-bold mb-6">Why Partner With Us?</h2>
+                <h2 className="text-3xl font-bold mb-6">{t("franchise.why.title")}</h2>
                 
                 <div className="space-y-4 mb-8">
                   {[
-                    "Exclusive territory rights in your region",
-                    "Comprehensive 2-week training program",
-                    "Marketing and brand support",
-                    "Proprietary technology platform",
-                    "Ongoing operational guidance",
-                    "Access to verified caregiver network",
-                    "Revenue optimization strategies",
-                    "Quality assurance protocols",
+                    t("franchise.partner.1"),
+                    t("franchise.partner.2"),
+                    t("franchise.partner.3"),
+                    t("franchise.partner.4"),
+                    t("franchise.partner.5"),
+                    t("franchise.partner.6"),
+                    t("franchise.partner.7"),
+                    t("franchise.partner.8"),
                   ].map((item, index) => (
                     <div key={index} className="flex items-center gap-3">
                       <div className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
@@ -173,7 +174,7 @@ export default function Franchise() {
 
                 <Card>
                   <CardContent className="pt-6">
-                    <h3 className="font-semibold mb-4">Available Territories</h3>
+                    <h3 className="font-semibold mb-4">{t("franchise.territories.title")}</h3>
                     <div className="flex flex-wrap gap-2">
                       {territories.slice(0, -2).map((territory, index) => (
                         <Badge key={index} variant="secondary" className="gap-1">
@@ -183,7 +184,7 @@ export default function Franchise() {
                       ))}
                     </div>
                     <p className="text-sm text-muted-foreground mt-4">
-                      Select territories still available. Contact us for detailed information about your preferred location.
+                      {t("franchise.territories.note")}
                     </p>
                   </CardContent>
                 </Card>
@@ -202,9 +203,9 @@ export default function Franchise() {
 
               <Card>
                 <CardHeader>
-                  <CardTitle>Franchise Inquiry</CardTitle>
+                  <CardTitle>{t("franchise.form.title")}</CardTitle>
                   <CardDescription>
-                    Fill out this form and our franchise team will reach out within 48 hours.
+                    {t("franchise.form.desc")}
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
@@ -215,9 +216,9 @@ export default function Franchise() {
                         name="name"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Your Name</FormLabel>
+                            <FormLabel>{t("franchise.form.name")}</FormLabel>
                             <FormControl>
-                              <Input placeholder="Enter your full name" {...field} data-testid="input-franchise-name" />
+                              <Input placeholder={t("franchise.form.name.placeholder")} {...field} data-testid="input-franchise-name" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -230,7 +231,7 @@ export default function Franchise() {
                           name="email"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Email</FormLabel>
+                              <FormLabel>{t("franchise.form.email")}</FormLabel>
                               <FormControl>
                                 <Input type="email" placeholder="your@email.com" {...field} data-testid="input-franchise-email" />
                               </FormControl>
@@ -243,7 +244,7 @@ export default function Franchise() {
                           name="phone"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Phone</FormLabel>
+                              <FormLabel>{t("franchise.form.phone")}</FormLabel>
                               <FormControl>
                                 <Input type="tel" placeholder="+91 XXXXX XXXXX" {...field} data-testid="input-franchise-phone" />
                               </FormControl>
@@ -258,11 +259,11 @@ export default function Franchise() {
                         name="preferredLocation"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Preferred Territory</FormLabel>
+                            <FormLabel>{t("franchise.form.territory")}</FormLabel>
                             <Select onValueChange={field.onChange} defaultValue={field.value}>
                               <FormControl>
                                 <SelectTrigger data-testid="select-franchise-location">
-                                  <SelectValue placeholder="Select a territory" />
+                                  <SelectValue placeholder={t("franchise.form.territory.placeholder")} />
                                 </SelectTrigger>
                               </FormControl>
                               <SelectContent>
@@ -283,11 +284,11 @@ export default function Franchise() {
                         name="investmentCapacity"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Investment Capacity (Optional)</FormLabel>
+                            <FormLabel>{t("franchise.form.investment")}</FormLabel>
                             <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                               <FormControl>
                                 <SelectTrigger data-testid="select-franchise-investment">
-                                  <SelectValue placeholder="Select range" />
+                                  <SelectValue placeholder={t("franchise.form.investment.placeholder")} />
                                 </SelectTrigger>
                               </FormControl>
                               <SelectContent>
@@ -308,9 +309,9 @@ export default function Franchise() {
                         name="experience"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Relevant Experience (Optional)</FormLabel>
+                            <FormLabel>{t("franchise.form.experience")}</FormLabel>
                             <FormControl>
-                              <Input placeholder="Healthcare, business, or entrepreneurial experience" {...field} value={field.value || ""} data-testid="input-franchise-experience" />
+                              <Input placeholder={t("franchise.form.experience.placeholder")} {...field} value={field.value || ""} data-testid="input-franchise-experience" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -322,10 +323,10 @@ export default function Franchise() {
                         name="message"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Additional Information (Optional)</FormLabel>
+                            <FormLabel>{t("franchise.form.message")}</FormLabel>
                             <FormControl>
                               <Textarea
-                                placeholder="Tell us about your interest in this opportunity..."
+                                placeholder={t("franchise.form.message.placeholder")}
                                 className="resize-none"
                                 {...field}
                                 value={field.value || ""}
@@ -341,11 +342,11 @@ export default function Franchise() {
                         {mutation.isPending ? (
                           <>
                             <Loader2 className="h-4 w-4 animate-spin" />
-                            Submitting...
+                            {t("franchise.form.submitting")}
                           </>
                         ) : (
                           <>
-                            Submit Inquiry
+                            {t("franchise.form.submit")}
                             <ArrowRight className="h-4 w-4" />
                           </>
                         )}

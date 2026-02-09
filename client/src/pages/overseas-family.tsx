@@ -16,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { SEOHead } from "@/components/seo-head";
+import { StructuredData } from "@/components/structured-data";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { PHONE_NUMBER, WHATSAPP_NUMBER } from "@/lib/constants";
 import { useLanguage } from "@/lib/language-context";
@@ -86,6 +87,7 @@ export default function OverseasFamily() {
         keywords="NRI parent care, overseas family care India, elderly care for NRI, remote health monitoring, video consultation Kerala"
         canonicalPath="/overseas-family"
       />
+      <StructuredData type="localBusiness" />
       <main>
         <section className="relative py-16 md:py-24 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
