@@ -29,6 +29,14 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **SEO Metadata**: Updated across pages to include partnership messaging and NDIS keywords
 - **Partner Links**: External links use `rel="noopener nofollow"` for SEO best practices
 
+### Brand Alignment with Primacy Care Australia (February 2026)
+- **Colour Palette**: Primary changed from teal (#0d9488) to warm orange (#f3943c) matching primacycare.com.au
+- **Font**: Changed from Plus Jakarta Sans/Inter to Jost (same font used on Australian site)
+- **Text Colours**: Foreground updated to dark navy (#1e293b), muted text to blue-grey (#67768e)
+- **Accent Tones**: Light orange tints for accent/sidebar instead of teal
+- **Dark Mode**: Orange primary adjusted to HSL 29 88% 55% for dark backgrounds
+- **Font Fallback**: Jost → Helvetica Neue → Arial → sans-serif
+
 ### World-Class Enhancements (February 2026)
 - **Scroll Animations**: Intersection Observer-based fade-in/slide-up animations on all major sections (ScrollReveal, StaggerChildren components)
 - **Floating WhatsApp Button**: Fixed bottom-right with pulse animation and auto-tooltip for instant contact

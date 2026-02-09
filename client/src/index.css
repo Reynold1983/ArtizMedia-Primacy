@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE - Healthcare themed with teal/blue primary */
+/* LIGHT MODE - Primacy Care Australia brand: warm orange primary, navy text */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
@@ -12,69 +12,69 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 210 20% 98%;
+  --background: 210 18% 98%;
 
-  --foreground: 215 25% 15%;
+  --foreground: 217 32% 17%;
 
   --border: 210 15% 88%;
 
   --card: 0 0% 100%;
 
-  --card-foreground: 215 25% 15%;
+  --card-foreground: 217 32% 17%;
 
   --card-border: 210 15% 90%;
 
-  --sidebar: 210 25% 96%;
+  --sidebar: 210 20% 96%;
 
-  --sidebar-foreground: 215 25% 20%;
+  --sidebar-foreground: 217 32% 20%;
 
   --sidebar-border: 210 15% 88%;
 
-  --sidebar-primary: 174 72% 40%;
+  --sidebar-primary: 29 88% 59%;
 
   --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 174 50% 92%;
+  --sidebar-accent: 29 60% 94%;
 
-  --sidebar-accent-foreground: 174 72% 25%;
+  --sidebar-accent-foreground: 29 70% 30%;
 
-  --sidebar-ring: 174 72% 40%;
+  --sidebar-ring: 29 88% 59%;
 
   --popover: 0 0% 100%;
 
-  --popover-foreground: 215 25% 15%;
+  --popover-foreground: 217 32% 17%;
 
   --popover-border: 210 15% 88%;
 
-  --primary: 174 72% 40%;
+  --primary: 29 88% 59%;
 
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 210 20% 94%;
+  --secondary: 210 18% 94%;
 
-  --secondary-foreground: 215 25% 25%;
+  --secondary-foreground: 217 32% 25%;
 
-  --muted: 210 15% 94%;
+  --muted: 207 20% 95%;
 
-  --muted-foreground: 215 15% 45%;
+  --muted-foreground: 217 16% 48%;
 
-  --accent: 174 50% 92%;
+  --accent: 29 60% 94%;
 
-  --accent-foreground: 174 72% 25%;
+  --accent-foreground: 29 70% 30%;
 
   --destructive: 0 72% 51%;
 
   --destructive-foreground: 0 0% 100%;
 
   --input: 210 15% 85%;
-  --ring: 174 72% 40%;
-  --chart-1: 174 72% 40%;
+  --ring: 29 88% 59%;
+  --chart-1: 29 88% 59%;
   --chart-2: 199 89% 48%;
-  --chart-3: 45 93% 47%;
-  --chart-4: 142 71% 45%;
-  --chart-5: 262 83% 58%;
+  --chart-3: 142 71% 45%;
+  --chart-4: 262 83% 58%;
+  --chart-5: 45 93% 47%;
 
-  --font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-sans: 'Jost', 'Helvetica Neue', Arial, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
   --radius: .5rem;
@@ -120,67 +120,67 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  --background: 215 25% 9%;
+  --background: 217 30% 9%;
 
-  --foreground: 210 20% 95%;
+  --foreground: 210 18% 95%;
 
-  --border: 215 20% 18%;
+  --border: 217 22% 18%;
 
-  --card: 215 25% 12%;
+  --card: 217 28% 12%;
 
-  --card-foreground: 210 20% 95%;
+  --card-foreground: 210 18% 95%;
 
-  --card-border: 215 20% 20%;
+  --card-border: 217 22% 20%;
 
-  --sidebar: 215 25% 8%;
+  --sidebar: 217 28% 8%;
 
-  --sidebar-foreground: 210 20% 90%;
+  --sidebar-foreground: 210 18% 90%;
 
-  --sidebar-border: 215 20% 18%;
+  --sidebar-border: 217 22% 18%;
 
-  --sidebar-primary: 174 72% 45%;
+  --sidebar-primary: 29 88% 55%;
 
   --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 174 50% 15%;
+  --sidebar-accent: 29 40% 18%;
 
-  --sidebar-accent-foreground: 174 50% 80%;
+  --sidebar-accent-foreground: 29 50% 80%;
 
-  --sidebar-ring: 174 72% 45%;
+  --sidebar-ring: 29 88% 55%;
 
-  --popover: 215 25% 12%;
+  --popover: 217 28% 12%;
 
-  --popover-foreground: 210 20% 95%;
+  --popover-foreground: 210 18% 95%;
 
-  --popover-border: 215 20% 20%;
+  --popover-border: 217 22% 20%;
 
-  --primary: 174 72% 45%;
+  --primary: 29 88% 55%;
 
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 215 20% 18%;
+  --secondary: 217 22% 18%;
 
-  --secondary-foreground: 210 20% 90%;
+  --secondary-foreground: 210 18% 90%;
 
-  --muted: 215 20% 16%;
+  --muted: 217 22% 16%;
 
-  --muted-foreground: 215 15% 55%;
+  --muted-foreground: 217 16% 55%;
 
-  --accent: 174 50% 18%;
+  --accent: 29 40% 18%;
 
-  --accent-foreground: 174 50% 85%;
+  --accent-foreground: 29 50% 85%;
 
   --destructive: 0 72% 55%;
 
   --destructive-foreground: 0 0% 100%;
 
-  --input: 215 20% 25%;
-  --ring: 174 72% 45%;
-  --chart-1: 174 72% 50%;
+  --input: 217 22% 25%;
+  --ring: 29 88% 55%;
+  --chart-1: 29 88% 55%;
   --chart-2: 199 89% 55%;
-  --chart-3: 45 93% 55%;
-  --chart-4: 142 71% 50%;
-  --chart-5: 262 83% 65%;
+  --chart-3: 142 71% 50%;
+  --chart-4: 262 83% 65%;
+  --chart-5: 45 93% 55%;
 
   --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.2);
   --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.25);
