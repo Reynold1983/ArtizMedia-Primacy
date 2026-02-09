@@ -17,6 +17,7 @@ import { useAnalytics } from "@/hooks/use-analytics";
 import Home from "@/pages/home";
 import Services from "@/pages/services";
 import About from "@/pages/about";
+import ImmediateCare from "@/pages/immediate-care";
 import DignifiedAging from "@/pages/dignified-aging";
 import Careers from "@/pages/careers";
 import OverseasFamily from "@/pages/overseas-family";
@@ -32,6 +33,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/services" component={Services} />
+      <Route path="/immediate-care" component={ImmediateCare} />
       <Route path="/about" component={About} />
       <Route path="/dignified-aging" component={DignifiedAging} />
       <Route path="/careers" component={Careers} />

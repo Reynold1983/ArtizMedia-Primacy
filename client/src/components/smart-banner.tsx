@@ -11,16 +11,16 @@ export function SmartBanner() {
   return (
     <div className="relative bg-primary text-primary-foreground py-2 px-4">
       <div className="container mx-auto flex items-center justify-center gap-2 text-center text-sm">
-        <span className="hidden sm:inline">Planning your parents' Golden Era? Book a Free Golden Era Assessment Today.</span>
-        <span className="sm:hidden">Golden Era Planning?</span>
-        <Link href="/dignified-aging#assessment">
+        <span className="hidden sm:inline">Two pathways to dignified care: Immediate Support or Golden Era Planning. Find the right one for your family.</span>
+        <span className="sm:hidden">Find Your Care Pathway</span>
+        <Link href="/dignified-aging">
           <Button 
             variant="secondary" 
             size="sm" 
             className="gap-1 h-7 text-xs"
             data-testid="banner-cta"
           >
-            Free Golden Era Assessment
+            Explore
             <ArrowRight className="h-3 w-3" />
           </Button>
         </Link>

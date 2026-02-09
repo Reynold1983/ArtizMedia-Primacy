@@ -42,12 +42,20 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 ### Golden Era Content Update (February 2026)
 - **Emotional Narrative**: Dignified Aging page rewritten with "Golden Era" emotional copy - "Our parents gave us everything...now plan their Golden Era"
 - **Stream Rename**: "Stage 1/Stage 2" renamed to "Stream 1: Immediate Care" and "Stream 2: Golden Era Assessment & Future Care Planning"
-- **Stream 1 Content**: Crisis intervention, hospital discharge, recovery support, loss of mobility, intensive family support with Purpose section
-- **Stream 2 Content**: Comprehensive assessments, lifestyle reviews, early identification, personalised care roadmaps, ongoing guidance with Purpose section
 - **Gratitude Section**: "One Moment of Gratitude. One Professional Plan." emotional closing section before assessment form
-- **CTA Standardization**: All CTAs site-wide updated to "Free Golden Era Assessment"
 - **FAQ Updated**: 8 questions rewritten with Golden Era and stream terminology
-- **Navigation**: "Dignified Aging Plans" simplified to "Dignified Aging"
+
+### Two-Stream Service Model (February 2026)
+- **Stream 1 Dedicated Page**: New `/immediate-care` page with SIL (Supported Independent Living), Crisis Intervention, Hospital Transition & Discharge Support, and In-Home Nursing & Clinical Care sections
+- **Stream 2 Expanded**: Dignified Aging page restructured with dedicated sub-sections for Dignified Aging Assessment (Step 1), Care Planning Services (Step 2), and Care Coordination Services (Step 3)
+- **Stream Overview**: Both pages feature stream overview cards showing both pathways with connector messaging
+- **Navigation Updated**: Two primary nav items: "Immediate Care & SIL" and "Dignified Aging & Care Planning" (Careers moved to footer only)
+- **Homepage TwoStreamsSection**: New side-by-side stream comparison component on homepage between PartnershipSection and ServicesSection
+- **Connector Messaging**: "Whether care is needed urgently or planned thoughtfully..." connector line used across homepage, Dignified Aging page, and Immediate Care page
+- **Stream-Specific CTAs**: Stream 1 uses "Need Immediate Support" / "Hospital Discharge Support" / "SIL Enquiries"; Stream 2 uses "Plan the Golden Era" / "Book an Assessment"
+- **SmartBanner**: Updated to promote both streams: "Two pathways to dignified care"
+- **Hero Section**: Added subtle "Need immediate care?" link to /immediate-care
+- **CTA Section**: Added "Need immediate care instead?" connector below main CTAs
 
 ## User Preferences
 

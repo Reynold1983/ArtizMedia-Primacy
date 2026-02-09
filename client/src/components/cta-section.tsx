@@ -89,6 +89,12 @@ export function CTASection({
               </Button>
             </div>
 
+            <Link href="/immediate-care">
+              <button className="text-sm text-primary-foreground/70 hover:text-primary-foreground transition-colors" data-testid="cta-immediate-care">
+                Need immediate care instead? Contact our crisis support team
+              </button>
+            </Link>
+
             <div className="flex flex-wrap justify-center items-center gap-6 text-sm">
               <div className="flex items-center gap-2">
                 <div className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />

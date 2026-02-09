@@ -62,6 +62,13 @@ export function HeroSection() {
             </Button>
           </div>
 
+          <Link href="/immediate-care">
+            <button className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="button-hero-immediate-care">
+              Need immediate care? Get urgent support now
+              <ArrowRight className="h-3 w-3" />
+            </button>
+          </Link>
+
           <div className="flex flex-wrap items-center gap-6 text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
               <div className="h-2 w-2 rounded-full bg-status-online animate-pulse" />

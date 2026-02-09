@@ -18,8 +18,8 @@ import { cn } from "@/lib/utils";
 const NAV_ITEMS = [
   { href: "/", labelKey: "nav.home" },
   { href: "/about", labelKey: "nav.about" },
-  { href: "/dignified-aging", labelKey: "nav.dignified.aging" },
-  { href: "/careers", labelKey: "nav.careers" },
+  { href: "/immediate-care", labelKey: "nav.immediate.care" },
+  { href: "/dignified-aging", labelKey: "nav.dignified.aging.planning" },
   { href: "/overseas-family", labelKey: "nav.overseas" },
   { href: "/contact", labelKey: "nav.contact" },
 ];

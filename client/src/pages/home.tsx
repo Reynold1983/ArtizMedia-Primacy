@@ -8,6 +8,7 @@ import { TestimonialsSection } from "@/components/testimonials-section";
 import { NRISection } from "@/components/nri-section";
 import { CTASection } from "@/components/cta-section";
 import { PartnershipSection } from "@/components/partnership-section";
+import { TwoStreamsSection } from "@/components/two-streams-section";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
         <HeroSection />
         <TrustBadges />
         <PartnershipSection />
+        <TwoStreamsSection />
         <ServicesSection />
         <NRISection />
         <TeamSection />
