@@ -1,0 +1,222 @@
+Primacy In-Home Care
+Two-Stream Service Model – Website Content & Structure Guide
+Core Philosophy (Applies Across the Website)
+
+Primacy In-Home Care delivers person-centred, dignity-led support that recognises two realities of aging and disability care:
+
+Care is sometimes required urgently, during crisis or transition
+
+Care is often best delivered proactively, through planning and coordination
+
+The website must clearly present two distinct but connected service streams, while maintaining one unified brand promise:
+
+Dignity, continuity, and confidence at every stage of care.
+
+STREAM 1
+Supported Independent Living (SIL) & Immediate Care Services
+Purpose of This Stream
+
+This stream addresses urgent, high-need, or transition-based care situations where immediate professional support is required to maintain safety, stability, and dignity.
+
+This is the crisis-response and clinical care arm of Primacy In-Home Care.
+
+Who This Stream Is For
+
+Individuals experiencing a sudden decline in health or independence
+
+NDIS participants requiring Supported Independent Living (SIL)
+
+People transitioning from hospital back to home
+
+Families needing urgent or short-term intensive care support
+
+Individuals requiring clinical or nursing-led in-home care
+
+Services Included Under Stream 1
+1. Supported Independent Living (SIL)
+
+24/7 or rostered support in shared or individual living arrangements
+
+Assistance with daily living, personal care, and routines
+
+Support that promotes independence while ensuring safety
+
+Structured care environments for participants with complex needs
+
+2. Crisis Intervention & Immediate In-Home Support
+
+Rapid response to unplanned care needs
+
+Short-term intensive support during health or behavioural crises
+
+Stabilisation support to prevent hospital readmission
+
+3. Hospital Transition & Discharge Support
+
+Coordination with hospitals, clinicians, and families
+
+Safe transition from hospital to home or supported accommodation
+
+Medication support, wound care, and recovery assistance
+
+Risk reduction and continuity of care post-discharge
+
+4. In-Home Nursing & Clinical Care
+
+Nursing-led care delivered at home
+
+Post-surgical and post-acute care
+
+Medication management and monitoring
+
+Complex care support under professional supervision
+
+Website Messaging Tone for Stream 1
+
+Reassuring
+
+Professional
+
+Calm under pressure
+
+Safety-focused
+
+Key emotional message:
+
+“When care is needed now, you are not alone.”
+
+Website Placement & Structure (Stream 1)
+
+Primary navigation item: “Immediate Care & SIL”
+
+Dedicated landing page explaining urgency and services
+
+Clear CTAs:
+
+“Need Immediate Support”
+
+“Hospital Discharge Support”
+
+“SIL Enquiries”
+
+STREAM 2
+Dignified Aging Assessment, Care Planning & Care Coordination
+Purpose of This Stream
+
+This stream focuses on proactive, future-focused care planning—helping individuals and families prepare for aging with dignity, clarity, and confidence.
+
+This is the planning, coordination, and long-term support arm of Primacy In-Home Care.
+
+Who This Stream Is For
+
+Older adults living independently
+
+Families wanting to plan their parents’ future care early
+
+Individuals not in crisis but wanting clarity and structure
+
+People seeking coordinated, long-term support rather than ad-hoc services
+
+Emotional Positioning – The Golden Era Concept
+
+This stream is positioned as an opportunity for children and families to professionally plan their parents’ Golden Era—the phase of life meant to be lived with comfort, respect, and purpose.
+
+Parents planned our childhood with love.
+Now, we can plan their Golden Era with dignity.
+
+Services Included Under Stream 2
+1. Dignified Aging Assessment
+
+Holistic assessments covering health, mobility, lifestyle, and wellbeing
+
+Identification of current and future support needs
+
+Risk assessment and early intervention planning
+
+Respectful, collaborative conversations with individuals and families
+
+2. Care Planning Services
+
+Personalised care roadmaps aligned with individual preferences
+
+Short-term and long-term care planning
+
+Transition planning for changing needs
+
+Avoidance of crisis-driven decisions
+
+3. Care Coordination Services
+
+Coordination of formal and informal supports
+
+Ongoing review and adjustment of care plans
+
+Liaison with families, providers, and clinicians
+
+Ensuring services remain aligned as needs evolve
+
+Website Messaging Tone for Stream 2
+
+Warm
+
+Reflective
+
+Empowering
+
+Family-focused
+
+Key emotional message:
+
+“Aging well is not about reacting to crisis. It’s about planning with intention.”
+
+Website Placement & Structure (Stream 2)
+
+Primary navigation item: “Dignified Aging & Care Planning”
+
+Dedicated landing page focused on proactive planning
+
+Sub-sections for:
+
+Assessments
+
+Care Planning
+
+Care Coordination
+
+CTAs:
+
+“Plan the Golden Era”
+
+“Book an Assessment”
+
+“Talk to a Care Planner”
+
+HOW BOTH STREAMS CONNECT (Important for Developers)
+
+The website must clearly show:
+
+Both streams operate independently but can connect
+
+Clients may enter via Stream 1 (crisis) and transition to Stream 2 (planning)
+
+Clients in Stream 2 may later access Stream 1 if needs escalate
+
+Suggested connector line used across pages:
+
+“Whether care is needed urgently or planned thoughtfully, Primacy In-Home Care provides continuity, dignity, and professional support at every stage.”
+
+Summary for Website Developers
+
+Two distinct service streams
+
+Separate landing pages
+
+Unified branding and philosophy
+
+Clear emotional distinction:
+
+Stream 1 = Immediate safety & stability
+
+Stream 2 = Future planning & dignity
+
+Strong family-oriented language, especially for Stream 2
