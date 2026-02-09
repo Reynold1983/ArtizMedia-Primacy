@@ -22,10 +22,10 @@ export function FloatingWhatsApp() {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-3">
       {showTooltip && !dismissed && (
         <div
-          className="relative bg-card border rounded-md p-3 pr-8 shadow-lg max-w-[220px] animate-in fade-in slide-in-from-bottom-2 duration-300"
+          className="relative bg-card border rounded-md p-3 pr-8 shadow-lg max-w-[220px] animate-in fade-in slide-in-from-bottom-2 duration-300 hidden sm:block"
           style={{ animationFillMode: "forwards" }}
         >
           <button
@@ -48,12 +48,12 @@ export function FloatingWhatsApp() {
         href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20Primacy%20In-Home%20Care%20services.`}
         target="_blank"
         rel="noopener"
-        className="group flex items-center justify-center h-14 w-14 rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"
+        className="group flex items-center justify-center h-12 w-12 sm:h-14 sm:w-14 rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"
         aria-label="Chat on WhatsApp"
         data-testid="button-floating-whatsapp"
       >
         <MessageCircle className="h-7 w-7" />
-        <span className="absolute h-14 w-14 rounded-full bg-[#25D366] animate-ping opacity-20" />
+        <span className="absolute h-12 w-12 sm:h-14 sm:w-14 rounded-full bg-[#25D366] animate-ping opacity-20" />
       </a>
     </div>
   );

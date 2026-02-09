@@ -59,7 +59,7 @@ function App() {
         <LanguageProvider>
           <QueryClientProvider client={queryClient}>
             <TooltipProvider>
-              <div className="flex min-h-screen flex-col">
+              <div className="flex min-h-screen flex-col overflow-x-hidden">
                 <SmartBanner />
                 <Header />
                 <div className="flex-1">

@@ -134,7 +134,7 @@ export function Footer() {
             <div className="mt-6">
               <Link href="/dignified-aging#assessment">
                 <Button className="w-full" data-testid="footer-book-assessment">
-                  Free Golden Era Assessment
+                  {t("services.get.started")}
                 </Button>
               </Link>
             </div>

@@ -20,7 +20,7 @@ export function BackToTop() {
   return (
     <button
       onClick={scrollToTop}
-      className="fixed bottom-6 left-6 z-50 flex items-center justify-center h-10 w-10 rounded-full bg-muted/80 backdrop-blur-sm border text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
+      className="fixed bottom-20 left-4 sm:bottom-6 sm:left-6 z-50 flex items-center justify-center h-10 w-10 rounded-full bg-muted/80 backdrop-blur-sm border text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
       style={{
         opacity: isVisible ? 1 : 0,
         transform: isVisible ? "translateY(0)" : "translateY(16px)",

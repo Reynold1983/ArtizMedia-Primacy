@@ -126,7 +126,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <Link href="/dignified-aging#assessment" className="hidden md:block">
               <Button size="sm" className="gap-1" data-testid="button-free-assessment">
-                Free Golden Era Assessment
+                {t("services.get.started")}
                 <ArrowRight className="h-3 w-3" />
               </Button>
             </Link>
