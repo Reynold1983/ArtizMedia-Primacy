@@ -69,9 +69,9 @@ export function HeroSection() {
             </button>
           </Link>
 
-          <div className="flex flex-wrap items-center gap-6 text-sm text-muted-foreground">
+          <div className="flex flex-wrap items-center gap-6 text-sm text-muted-foreground mt-4">
             <div className="flex items-center gap-2">
-              <div className="h-2 w-2 rounded-full bg-status-online animate-pulse" />
+              <div className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />
               <span>{t("support.247")}</span>
             </div>
             <button

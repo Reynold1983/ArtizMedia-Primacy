@@ -332,7 +332,7 @@ export default function DignifiedAging() {
                   Dignified Aging Assessment
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Holistic assessments covering health, mobility, lifestyle, and wellbeing
+                  A comprehensive evaluation of your parent's health, independence, and future care needs
                 </p>
               </div>
             </ScrollReveal>
@@ -350,12 +350,7 @@ export default function DignifiedAging() {
                         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10">
                           <item.icon className="h-5 w-5 text-primary" />
                         </div>
-                        <div className="flex-1">
-                          <div className="flex items-start gap-2">
-                            <Check className="h-4 w-4 text-primary shrink-0 mt-1" />
-                            <p className="text-sm leading-relaxed">{item.text}</p>
-                          </div>
-                        </div>
+                        <p className="text-sm leading-relaxed flex-1">{item.text}</p>
                       </div>
                     </CardContent>
                   </Card>
@@ -374,7 +369,7 @@ export default function DignifiedAging() {
                   Care Planning Services
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Personalised care roadmaps aligned with individual preferences
+                  Personalised care roadmaps designed around your family's values and goals
                 </p>
               </div>
             </ScrollReveal>
@@ -392,12 +387,7 @@ export default function DignifiedAging() {
                         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10">
                           <item.icon className="h-5 w-5 text-primary" />
                         </div>
-                        <div className="flex-1">
-                          <div className="flex items-start gap-2">
-                            <Check className="h-4 w-4 text-primary shrink-0 mt-1" />
-                            <p className="text-sm leading-relaxed">{item.text}</p>
-                          </div>
-                        </div>
+                        <p className="text-sm leading-relaxed flex-1">{item.text}</p>
                       </div>
                     </CardContent>
                   </Card>
@@ -416,7 +406,7 @@ export default function DignifiedAging() {
                   Care Coordination Services
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Coordination of formal and informal supports
+                  Seamless coordination between your family, care providers, and clinicians
                 </p>
               </div>
             </ScrollReveal>
@@ -434,12 +424,7 @@ export default function DignifiedAging() {
                         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10">
                           <item.icon className="h-5 w-5 text-primary" />
                         </div>
-                        <div className="flex-1">
-                          <div className="flex items-start gap-2">
-                            <Check className="h-4 w-4 text-primary shrink-0 mt-1" />
-                            <p className="text-sm leading-relaxed">{item.text}</p>
-                          </div>
-                        </div>
+                        <p className="text-sm leading-relaxed flex-1">{item.text}</p>
                       </div>
                     </CardContent>
                   </Card>

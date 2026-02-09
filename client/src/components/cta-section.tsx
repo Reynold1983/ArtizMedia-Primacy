@@ -95,7 +95,7 @@ export function CTASection({
               </button>
             </Link>
 
-            <div className="flex flex-wrap justify-center items-center gap-6 text-sm">
+            <div className="flex flex-wrap justify-center items-center gap-6 text-sm mt-4">
               <div className="flex items-center gap-2">
                 <div className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />
                 <span>{t("support.247")}</span>

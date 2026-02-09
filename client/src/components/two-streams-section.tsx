@@ -26,10 +26,10 @@ export function TwoStreamsSection() {
             className="hover-elevate overflow-visible relative"
             data-testid="stream1-card"
           >
-            <div className="h-6 bg-amber-600 dark:bg-amber-500 rounded-t-md" />
+            <div className="h-6 bg-primary/80 rounded-t-md" />
             <CardHeader className="pt-6">
-              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-amber-100 dark:bg-amber-900/40 mb-4">
-                <Shield className="h-7 w-7 text-amber-600 dark:text-amber-500" />
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 mb-4">
+                <Shield className="h-7 w-7 text-primary" />
               </div>
               <CardTitle className="text-xl">Immediate Care & SIL</CardTitle>
               <p className="text-sm font-medium text-muted-foreground">When care is needed now</p>
@@ -47,7 +47,7 @@ export function TwoStreamsSection() {
                   "In-home nursing & clinical care",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-2 text-sm">
-                    <Check className="h-4 w-4 text-amber-600 dark:text-amber-500 mt-0.5 shrink-0" />
+                    <Check className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                     <span>{item}</span>
                   </li>
                 ))}

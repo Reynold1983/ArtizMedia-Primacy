@@ -68,7 +68,7 @@ export default function Contact() {
     <>
       <SEOHead
         title="Contact Us"
-        description="Contact Primacy In-Home Care for inquiries about our home healthcare services in Kerala. Call +91 8589 000 111 or WhatsApp us. 24/7 support available."
+        description="Contact Primacy In-Home Care for inquiries about our home healthcare services in Kerala. Call +91 99954 44167 or WhatsApp us. 24/7 support available."
         keywords="contact Primacy, home care inquiry Kerala, healthcare helpline, home nursing contact"
         canonicalPath="/contact"
       />
