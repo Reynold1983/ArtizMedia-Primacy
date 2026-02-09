@@ -45,6 +45,14 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **Gratitude Section**: "One Moment of Gratitude. One Professional Plan." emotional closing section before assessment form
 - **FAQ Updated**: 8 questions rewritten with Golden Era and stream terminology
 
+### About Page Rebuild (February 2026)
+- **Hero**: New headline "Caring for Life's Golden Era with Dignity and Professionalism" with dual CTAs
+- **Philosophy Section**: "Dignity at Every Stage of Care" with 4 pillars (relationship, independence, family partnership, cultural sensitivity)
+- **Two Streams Core Section**: Detailed Stream 1 (SIL & Immediate Care) and Stream 2 (Dignified Aging & Care Planning) with services, audience, and emotional positioning
+- **Stream Connector**: "Care That Moves With You" section explaining how clients transition between streams
+- **Why Primacy**: 5 value proposition cards (family-centred, clinical standards, cultural sensitivity, independence, long-term partnership)
+- **SEO**: Updated title "About Us - Primacy In-Home Care Kerala" and meta description
+
 ### Two-Stream Service Model (February 2026)
 - **Stream 1 Dedicated Page**: New `/immediate-care` page with SIL (Supported Independent Living), Crisis Intervention, Hospital Transition & Discharge Support, and In-Home Nursing & Clinical Care sections
 - **Stream 2 Expanded**: Dignified Aging page restructured with dedicated sub-sections for Dignified Aging Assessment (Step 1), Care Planning Services (Step 2), and Care Coordination Services (Step 3)
