@@ -1,0 +1,222 @@
+PRIMACY IN-HOME CARE – KERALA
+“ABOUT US” PAGE
+MASTER CONTENT & DESIGN BRIEF FOR DEVELOPERS
+1. BRAND CONTEXT & ALIGNMENT
+
+Primacy In-Home Care – Kerala is part of the broader Primacy Care ecosystem.
+This page must feel like a natural extension of the existing Primacy Care Australia website — not a separate brand.
+
+Non-Negotiable Brand Rules
+
+Use the same colour palette as Primacy Care Australia
+
+Use the same fonts, typography hierarchy, and UI styles
+
+Use the same button styles, hover states, spacing, and layout logic
+
+No new colours, fonts, or visual themes to be introduced
+
+Content may be localised for Kerala.
+Branding must remain consistent globally.
+
+2. PAGE PURPOSE
+
+The About Us page must:
+
+Explain who Primacy In-Home Care – Kerala is
+
+Clearly communicate the two-stream care model
+
+Convey trust, professionalism, and emotional connection
+
+Position the service as both:
+
+A crisis-ready care provider, and
+
+A proactive partner in dignified aging & future planning
+
+3. CORE PHILOSOPHY (CONTENT DIRECTION)
+Key Concept: Dignified Aging & the Golden Era
+
+Parents spent their lives raising their children with love, planning their future carefully.
+Primacy In-Home Care exists to give families the opportunity to professionally plan their parents’ Golden Era — with dignity, respect, and clarity.
+
+This emotional narrative must be present, but:
+
+Not overly sentimental
+
+Still professional and healthcare-grade
+
+4. PAGE STRUCTURE & CONTENT (SECTION BY SECTION)
+SECTION 1: HERO / INTRODUCTION
+
+Headline (example – wording may be refined):
+Caring for Life’s Golden Era with Dignity and Professionalism
+
+Intro Paragraph:
+Primacy In-Home Care – Kerala provides trusted, professional in-home care services that support older adults and individuals with care needs to live safely, independently, and with dignity. We work in partnership with families to deliver care that respects personal values, cultural traditions, and individual choice.
+
+We recognise that care needs arise in two ways — sometimes suddenly, and sometimes gradually. That is why our services are delivered through two clearly defined care streams, designed to support families at every stage.
+
+CTAs:
+
+Explore Our Care Services
+
+Talk to Our Care Team
+
+SECTION 2: OUR PHILOSOPHY
+
+Heading:
+Our Philosophy: Dignity at Every Stage of Care
+
+Content Direction:
+
+Care is not just a service — it is a relationship
+
+Independence, respect, and choice are central
+
+Families are partners in the care journey
+
+Cultural sensitivity and personal values are respected
+
+Tone: calm, reassuring, professional.
+
+5. OUR TWO STREAMS OF CARE (CORE SECTION)
+
+This is the most important section on the page.
+
+STREAM 1
+Supported Independent Living (SIL) & Immediate Care Services
+
+Purpose:
+This stream addresses urgent, high-need, or transition-based care situations.
+
+It is the crisis response and clinical care arm of Primacy In-Home Care.
+
+Who This Is For:
+
+Individuals experiencing sudden health decline
+
+People transitioning from hospital to home
+
+Families facing urgent care needs
+
+Individuals requiring structured Supported Independent Living
+
+Services Included:
+
+Supported Independent Living (SIL)
+
+Crisis intervention and rapid in-home support
+
+Hospital discharge and transition care
+
+In-home nursing and clinical care
+
+Emotional Positioning:
+“When care is needed now, families can rely on professional, compassionate support.”
+
+STREAM 2
+Dignified Aging Assessment, Care Planning & Care Coordination
+
+Purpose:
+This stream focuses on proactive, future-focused care planning.
+
+It is designed to help families plan ahead, preserve independence, and avoid crisis-driven decisions.
+
+Golden Era Positioning (Important):
+Parents once planned their children’s lives with care.
+This stream allows children and families to professionally plan their parents’ Golden Era — thoughtfully, respectfully, and with confidence.
+
+Services Included:
+
+Dignified aging assessments
+
+Personalised care planning services
+
+Ongoing care coordination
+
+Long-term support planning
+
+Emotional Positioning:
+“Aging well is not about reacting to crisis — it is about planning with intention.”
+
+6. CONNECTION BETWEEN THE TWO STREAMS
+
+The website must clearly communicate that:
+
+Clients may enter via Stream 1 (crisis) and later move into Stream 2 (planning)
+
+Clients in Stream 2 may access Stream 1 if needs escalate
+
+Care is continuous and coordinated, not fragmented
+
+Suggested Connector Line:
+
+Whether care is needed urgently or planned thoughtfully, Primacy In-Home Care provides continuity, dignity, and professional support at every stage.
+
+7. WHY PRIMACY IN-HOME CARE (VALUE PROPOSITION)
+
+Highlight:
+
+Family-centred approach
+
+Professional and clinical standards
+
+Cultural sensitivity
+
+Respect for independence and dignity
+
+Long-term partnership with families
+
+Use short bullets or cards consistent with the Australian site style.
+
+8. COLOUR, UI & DESIGN RULES (MANDATORY)
+Colour Theme
+
+Use exact same colour palette as Primacy Care Australia
+
+No new shades, gradients, or decorative colours
+
+Typography
+
+Same fonts
+
+Same heading hierarchy
+
+Same paragraph spacing
+
+UI Components
+
+Same button styles and CTAs
+
+Same icon style
+
+Same section spacing and layout rhythm
+
+Visual Tone
+
+Clean
+
+Professional
+
+Healthcare-grade
+
+Warm but not decorative
+
+9. SEO & META (FOR DEVELOPERS)
+
+Page Title:
+About Us – Primacy In-Home Care Kerala
+
+Meta Description:
+Learn about Primacy In-Home Care Kerala, our philosophy of dignified aging, and our two-stream approach to immediate care, SIL, and proactive care planning.
+
+10. FINAL DEVELOPER CHECKLIST
+
+✔ Same brand colours as Primacy Care Australia
+✔ Same fonts & UI patterns
+✔ Two-stream model clearly visible
+✔ Emotional Golden Era narrative included
+✔ Professional, non-sentimental tone
+✔ Clear CTAs across the page
