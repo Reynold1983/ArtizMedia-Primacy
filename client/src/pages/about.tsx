@@ -87,7 +87,7 @@ const valueProps = [
     icon: Award,
     title: "Professional & Clinical Standards",
     description:
-      "Backed by 15+ years of Australian healthcare experience, NDIS registration, and AHPRA-aligned clinical governance.",
+      "Backed by 15+ years of Australian healthcare experience and internationally aligned clinical governance.",
   },
   {
     icon: Globe,
@@ -115,7 +115,7 @@ export default function About() {
       <SEOHead
         title="About Us - Primacy In-Home Care Kerala"
         description="Learn about Primacy In-Home Care Kerala, our philosophy of dignified aging, and our two-stream approach to immediate care, SIL, and proactive care planning."
-        keywords="about Primacy, home care company Kerala, Australian healthcare India, elderly care provider, dignified aging, SIL, immediate care, care planning, NDIS, Primacy Care Australia"
+        keywords="about Primacy, home care company Kerala, Australian healthcare India, elderly care provider, dignified aging, SIL, immediate care, care planning, Primacy Care Australia"
         canonicalPath="/about"
       />
       <main>

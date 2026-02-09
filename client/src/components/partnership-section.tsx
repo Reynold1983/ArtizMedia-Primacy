@@ -16,7 +16,7 @@ const partners = [
     name: "Primacy Care Australia",
     subtitle: "",
     role: "Clinical Governance",
-    description: "15+ years of NDIS-registered experience providing clinical oversight and quality assurance standards.",
+    description: "15+ years of experience providing clinical oversight and quality assurance standards.",
     icon: Shield,
     link: PARTNER_LINKS.primacyCareAustralia,
   },
@@ -43,7 +43,7 @@ export function PartnershipSection() {
               The Triple-Partnership Ecosystem
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Bringing the combined expertise of Australia's leading NDIS and Recovery specialists to India.
+              Bringing the combined expertise of Australia's leading care and recovery specialists to India.
             </p>
           </div>
         </ScrollReveal>
@@ -131,7 +131,7 @@ export function PartnershipRibbon() {
           </div>
         </div>
         <p className="text-xs text-muted-foreground text-center mt-2">
-          Bringing the combined expertise of Australia's leading NDIS and Recovery specialists to India.
+          Bringing the combined expertise of Australia's leading care and recovery specialists to India.
         </p>
       </div>
     </div>

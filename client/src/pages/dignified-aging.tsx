@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     question: "How is Primacy connected to Australian healthcare?",
-    answer: "Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, bringing over 15 years of NDIS-registered expertise. Our clinical governance, training protocols, and quality standards are all based on Australian healthcare frameworks, ensuring world-class care delivered locally."
+    answer: "Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, bringing over 15 years of expertise. Our clinical governance, training protocols, and quality standards are all based on Australian healthcare frameworks, ensuring world-class care delivered locally."
   },
   {
     question: "What areas in Kerala do you serve?",
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     question: "What qualifications do your caregivers have?",
-    answer: "All our caregivers undergo a rigorous 4-step verification process including identity verification, police clearance, medical fitness certification, and character reference checks. Our nursing staff are trained to AHPRA (Australian Health Practitioner Regulation Agency) standards, ensuring the highest quality of care."
+    answer: "All our caregivers undergo a rigorous 4-step verification process including identity verification, police clearance, medical fitness certification, and character reference checks. Our nursing staff are trained to international clinical standards, ensuring the highest quality of care."
   },
   {
     question: "What is the difference between Stream 1 and Stream 2?",
@@ -159,7 +159,7 @@ export default function DignifiedAging() {
       <SEOHead
         title="Dignified Aging \u2013 Planning the Golden Era of Life"
         description="Our parents gave us everything. Now plan their Golden Era with dignity, comfort, and professional guidance. Free 65+ assessment. Primacy In-Home Care India, partnered with Primacy Care Australia."
-        keywords="dignified aging, golden era planning, 65+ care, elderly care plans, senior care India, proactive aging, Australian healthcare Kerala, NDIS, Primacy Care Australia, Recovery Plus Support"
+        keywords="dignified aging, golden era planning, 65+ care, elderly care plans, senior care India, proactive aging, Australian healthcare Kerala, Primacy Care Australia, Recovery Plus Support"
         canonicalPath="/dignified-aging"
       />
       <StructuredData type="faqPage" faqs={faqs} />
@@ -228,7 +228,7 @@ export default function DignifiedAging() {
               <ScrollReveal variant="fade-left" delay={200}>
               <div className="space-y-4">
                 {[
-                  { icon: Shield, text: "NDIS-registered expertise from Australia" },
+                  { icon: Shield, text: "Australian clinical governance expertise" },
                   { icon: Users, text: "15+ years of proven clinical governance" },
                   { icon: Heart, text: "Care that honours a lifetime of sacrifice" },
                   { icon: Home, text: "Delivered in familiar home surroundings" },
@@ -475,7 +475,7 @@ export default function DignifiedAging() {
                 </h2>
                 <p className="text-muted-foreground">
                   Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia,
-                  bringing over 15 years of NDIS-registered expertise and Australian clinical governance to Kerala.
+                  bringing over 15 years of expertise and Australian clinical governance to Kerala.
                 </p>
               </div>
             </ScrollReveal>

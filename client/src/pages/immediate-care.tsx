@@ -65,7 +65,7 @@ const services = [
 
 const audienceItems = [
   "Individuals experiencing a sudden decline in health or independence",
-  "NDIS participants requiring Supported Independent Living (SIL)",
+  "Individuals requiring Supported Independent Living (SIL)",
   "People transitioning from hospital back to home",
   "Families needing urgent or short-term intensive care support",
   "Individuals requiring clinical or nursing-led in-home care",
@@ -77,7 +77,7 @@ export default function ImmediateCare() {
       <SEOHead
         title="Immediate Care & SIL - When Care Cannot Wait"
         description="When care cannot wait, Primacy In-Home Care provides immediate support, Supported Independent Living (SIL), crisis intervention, hospital discharge coordination, and in-home nursing. Rapid, professional, dignified care when you need it most."
-        keywords="immediate care, SIL, supported independent living, crisis care, hospital discharge support, in-home nursing, urgent care, NDIS, Primacy Care"
+        keywords="immediate care, SIL, supported independent living, crisis care, hospital discharge support, in-home nursing, urgent care, Primacy Care"
         canonicalPath="/immediate-care"
       />
       <StructuredData type="localBusiness" />

@@ -76,8 +76,8 @@ export const TRUST_BADGES = [
     icon: "Clock",
   },
   {
-    title: "AHPRA Registered",
-    description: "Australian nursing standards",
+    title: "500+ Families",
+    description: "Trusted care across Kerala",
     icon: "BadgeCheck",
   },
 ] as const;
@@ -92,7 +92,7 @@ export const TEAM_MEMBERS = [
   {
     name: "Sr. Rachel Thomas",
     role: "Head of Nursing",
-    bio: "RN with AHPRA registration. 15 years of experience in Australian healthcare. Expert in palliative and wound care.",
+    bio: "RN with 15 years of experience in Australian healthcare. Expert in palliative and wound care.",
     image: "nurse-1",
   },
   {

@@ -15,8 +15,8 @@ export default function Home() {
     <>
       <SEOHead
         canonicalPath="/"
-        description="Primacy In-Home Care India | Australian Standard Healthcare in Kerala | Partnered with Primacy Care Australia & Recovery Plus Support. 15+ years NDIS experience."
-        keywords="home care Kerala, in-home nursing Kottayam, elderly care Ernakulam, palliative care India, Australian standard healthcare, NRI family care, NDIS, Primacy Care Australia"
+        description="Primacy In-Home Care India | Australian Standard Healthcare in Kerala | Partnered with Primacy Care Australia & Recovery Plus Support. 15+ years experience."
+        keywords="home care Kerala, in-home nursing Kottayam, elderly care Ernakulam, palliative care India, Australian standard healthcare, NRI family care, Primacy Care Australia"
       />
       <StructuredData type="organization" />
       <StructuredData type="localBusiness" />

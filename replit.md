@@ -2,7 +2,7 @@
 
 ## Overview
 
-Primacy In-Home Care is a healthcare website for an in-home care service provider operating in Kerala, India. The company is positioned as the Indian extension of Primacy Care Australia, emphasizing 15+ years of Australian healthcare expertise, NDIS registration, and AHPRA standards. The website serves both local families and NRI (Non-Resident Indian) families who need to coordinate care for elderly parents remotely.
+Primacy In-Home Care is a healthcare website for an in-home care service provider operating in Kerala, India. The company is positioned as the Indian extension of Primacy Care Australia, emphasizing 15+ years of Australian healthcare expertise and international clinical standards. The website serves both local families and NRI (Non-Resident Indian) families who need to coordinate care for elderly parents remotely.
 
 The core marketing campaign is "Dignified Aging" - positioning elder care as a proactive life-stage plan rather than a crisis response. Key features include a free 65+ assessment tool, service information, franchise opportunities, and an overseas family coordination portal.
 
@@ -15,7 +15,7 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **SmartBanner**: Dismissible campaign banner promoting "Free 65+ Assessment" across all pages
 - **Navigation Update**: Renamed "Packages" to "Dignified Aging Plans" in header/footer
 - **CTA Standardization**: All CTAs site-wide updated to "Free 65+ Assessment" pointing to `/dignified-aging#assessment`
-- **Evergreen Messaging**: Removed all specific dates (2008, 2015, etc.) from About page; replaced with evergreen metrics (15+ Years, 500+ Families, NDIS Registered)
+- **Evergreen Messaging**: Removed all specific dates (2008, 2015, etc.) from About page; replaced with evergreen metrics (15+ Years, 500+ Families, Australian Standards)
 - **Legacy Routes**: `/assessment` and `/packages` now redirect to `/dignified-aging`
 - **Branding**: Emphasized "Primacy Group (Australia | India)" partnership throughout
 
@@ -26,7 +26,7 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
   - Primacy Care Australia (Clinical Governance) - linked to primacycare.com.au
   - Recovery Plus Support (Specialist Recovery Partner) - linked to recoveryplussupport.com.au
 - **Footer Partnership Ribbon**: "Partnering With" section with links to Australian partners
-- **SEO Metadata**: Updated across pages to include partnership messaging and NDIS keywords
+- **SEO Metadata**: Updated across pages to include partnership messaging
 - **Partner Links**: External links use `rel="noopener nofollow"` for SEO best practices
 
 ### Brand Alignment with Primacy Care Australia (February 2026)
@@ -45,7 +45,7 @@ The core marketing campaign is "Dignified Aging" - positioning elder care as a p
 - **Structured Data (JSON-LD)**: MedicalOrganization, HomeHealthCareService, and FAQPage schemas for rich Google results
 - **Back-to-Top Button**: Smooth scroll, appears after 500px scroll depth
 - **SEO Files**: sitemap.xml and robots.txt in client/public/ for search engine crawling
-- **ISO Certification Removed**: Replaced with NDIS Registered badge throughout
+- **Registration References Removed**: All NDIS and AHPRA registration claims removed; replaced with "Australian Standards" and "500+ Families" trust badges
 
 ### Golden Era Content Update (February 2026)
 - **Emotional Narrative**: Dignified Aging page rewritten with "Golden Era" emotional copy - "Our parents gave us everything...now plan their Golden Era"

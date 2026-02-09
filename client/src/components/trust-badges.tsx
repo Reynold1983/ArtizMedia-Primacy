@@ -12,9 +12,9 @@ const iconMap = {
 
 const badges = [
   { icon: "Shield", titleKey: "trust.licensed", descKey: "trust.licensed.desc" },
-  { icon: "Award", titleKey: "trust.ndis", descKey: "trust.ndis.desc" },
+  { icon: "Award", titleKey: "trust.australian", descKey: "trust.australian.desc" },
   { icon: "Clock", titleKey: "trust.years", descKey: "trust.years.desc" },
-  { icon: "BadgeCheck", titleKey: "trust.ahpra", descKey: "trust.ahpra.desc" },
+  { icon: "BadgeCheck", titleKey: "trust.families", descKey: "trust.families.desc" },
 ];
 
 export function TrustBadges() {
