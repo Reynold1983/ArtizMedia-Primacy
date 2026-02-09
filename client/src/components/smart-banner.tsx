@@ -2,17 +2,19 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useLanguage } from "@/lib/language-context";
 
 export function SmartBanner() {
   const [isVisible, setIsVisible] = useState(true);
+  const { t } = useLanguage();
 
   if (!isVisible) return null;
 
   return (
     <div className="relative bg-primary text-primary-foreground py-2 px-4">
       <div className="container mx-auto flex items-center justify-center gap-2 text-center text-sm">
-        <span className="hidden sm:inline">Two pathways to dignified care: Immediate Support or Golden Era Planning. Find the right one for your family.</span>
-        <span className="sm:hidden">Find Your Care Pathway</span>
+        <span className="hidden sm:inline">{t("banner.text")}</span>
+        <span className="sm:hidden">{t("banner.text")}</span>
         <Link href="/dignified-aging">
           <Button 
             variant="secondary" 
@@ -20,7 +22,7 @@ export function SmartBanner() {
             className="gap-1 h-7 text-xs"
             data-testid="banner-cta"
           >
-            Explore
+            {t("banner.btn")}
             <ArrowRight className="h-3 w-3" />
           </Button>
         </Link>

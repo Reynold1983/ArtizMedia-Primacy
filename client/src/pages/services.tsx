@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { SEOHead } from "@/components/seo-head";
 import { SERVICES } from "@/lib/constants";
 import { CTASection } from "@/components/cta-section";
+import { useLanguage } from "@/lib/language-context";
 import heroCareImage from "@/assets/images/hero-care.jpg";
 import elderlyCareImage from "@/assets/images/elderly-care.jpg";
 import rehabCareImage from "@/assets/images/rehab-care.jpg";
@@ -32,6 +33,7 @@ const imageMap: Record<string, string> = {
 
 export default function Services() {
   const [location] = useLocation();
+  const { t } = useLanguage();
 
   useEffect(() => {
     const hash = window.location.hash.slice(1);
@@ -58,14 +60,12 @@ export default function Services() {
           <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
           <div className="container mx-auto px-4 relative">
             <div className="text-center max-w-3xl mx-auto">
-              <Badge variant="outline" className="mb-4">Our Services</Badge>
+              <Badge variant="outline" className="mb-4">{t("services.badge")}</Badge>
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Comprehensive Care Solutions
+                {t("services.title")}
               </h1>
               <p className="text-lg text-muted-foreground">
-                From daily assistance to specialized medical care, we provide a full spectrum of 
-                in-home healthcare services following Australian standards. Each service is 
-                tailored to meet your unique needs.
+                {t("services.subtitle")}
               </p>
             </div>
           </div>
@@ -102,7 +102,7 @@ export default function Services() {
                         <div className="flex h-12 w-12 items-center justify-center rounded-md bg-primary/10">
                           <Icon className="h-6 w-6 text-primary" />
                         </div>
-                        <Badge variant="secondary">From ₹{service.startingPrice}/mo</Badge>
+                        <Badge variant="secondary">{t("services.from")} ₹{service.startingPrice}{t("services.per.month")}</Badge>
                       </div>
 
                       <h2 className="text-3xl font-bold mb-4">{service.title}</h2>
@@ -119,7 +119,7 @@ export default function Services() {
 
                       <Link href="/dignified-aging#assessment">
                         <Button className="gap-2" data-testid={`button-get-started-${service.id}`}>
-                          Free Golden Era Assessment
+                          {t("services.get.started")}
                           <ArrowRight className="h-4 w-4" />
                         </Button>
                       </Link>

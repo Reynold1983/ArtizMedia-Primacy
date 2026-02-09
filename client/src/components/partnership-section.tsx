@@ -2,48 +2,51 @@ import { Card, CardContent } from "@/components/ui/card";
 import { MapPin, Shield, Heart } from "lucide-react";
 import { PARTNER_LINKS } from "@/lib/constants";
 import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
-
-const partners = [
-  {
-    name: "Primacy In-Home Care",
-    subtitle: "India",
-    role: "Local Expertise",
-    description: "Delivering Australian-standard healthcare directly to families across Kerala with trained, verified caregivers.",
-    icon: MapPin,
-    highlight: true,
-  },
-  {
-    name: "Primacy Care Australia",
-    subtitle: "",
-    role: "Clinical Governance",
-    description: "15+ years of experience providing clinical oversight and quality assurance standards.",
-    icon: Shield,
-    link: PARTNER_LINKS.primacyCareAustralia,
-  },
-  {
-    name: "Recovery Plus Support",
-    subtitle: "",
-    role: "Specialist Recovery Partner",
-    description: "Expert coordination for specialized recovery and disability support services.",
-    icon: Heart,
-    link: PARTNER_LINKS.recoveryPlusSupport,
-  },
-];
+import { useLanguage } from "@/lib/language-context";
 
 export function PartnershipSection() {
+  const { t } = useLanguage();
+
+  const partners = [
+    {
+      name: t("partnership.primacy.india"),
+      subtitle: t("partnership.primacy.india.subtitle"),
+      role: t("partnership.primacy.india.role"),
+      description: t("partnership.primacy.india.desc"),
+      icon: MapPin,
+      highlight: true,
+    },
+    {
+      name: t("partnership.primacy.australia"),
+      subtitle: "",
+      role: t("partnership.primacy.australia.role"),
+      description: t("partnership.primacy.australia.desc"),
+      icon: Shield,
+      link: PARTNER_LINKS.primacyCareAustralia,
+    },
+    {
+      name: t("partnership.recovery"),
+      subtitle: "",
+      role: t("partnership.recovery.role"),
+      description: t("partnership.recovery.desc"),
+      icon: Heart,
+      link: PARTNER_LINKS.recoveryPlusSupport,
+    },
+  ];
+
   return (
     <section className="py-16 md:py-24 bg-muted/30">
       <div className="container mx-auto px-4">
         <ScrollReveal variant="fade-up">
           <div className="text-center mb-12">
             <span className="inline-block px-3 py-1 text-sm font-medium bg-primary/10 text-primary rounded-full mb-4">
-              Global Network
+              {t("partnership.badge")}
             </span>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              The Triple-Partnership Ecosystem
+              {t("partnership.title")}
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Bringing the combined expertise of Australia's leading care and recovery specialists to India.
+              {t("partnership.subtitle")}
             </p>
           </div>
         </ScrollReveal>
@@ -70,7 +73,7 @@ export function PartnershipSection() {
                   <p className="text-sm text-muted-foreground">{partner.description}</p>
                   {partner.link && (
                     <p className="text-xs text-muted-foreground mt-3">
-                      Visit website →
+                      {t("partnership.visit")}
                     </p>
                   )}
                 </CardContent>
@@ -101,11 +104,13 @@ export function PartnershipSection() {
 }
 
 export function PartnershipRibbon() {
+  const { t } = useLanguage();
+
   return (
     <div className="bg-muted/50 border-t border-b py-4">
       <div className="container mx-auto px-4">
         <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center">
-          <span className="text-sm font-medium">Partnering With:</span>
+          <span className="text-sm font-medium">{t("partnership.ribbon.label")}</span>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a 
               href={PARTNER_LINKS.primacyCareAustralia}
@@ -131,7 +136,7 @@ export function PartnershipRibbon() {
           </div>
         </div>
         <p className="text-xs text-muted-foreground text-center mt-2">
-          Bringing the combined expertise of Australia's leading care and recovery specialists to India.
+          {t("partnership.ribbon.subtitle")}
         </p>
       </div>
     </div>

@@ -35,7 +35,7 @@ const SERVICE_KEYS: Record<string, string> = {
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [location, setLocation] = useLocation();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   const handleWhatsApp = () => {
     window.open(`https://wa.me/${WHATSAPP_NUMBER}`, "_blank");
@@ -197,10 +197,14 @@ export function Header() {
                 {t(link.labelKey)}
               </button>
             ))}
-            <div className="mt-4 pt-4 border-t">
+            <div className="mt-4 pt-4 border-t space-y-3">
+              <div className="flex items-center justify-between px-4 py-2">
+                <span className="text-sm font-medium text-muted-foreground">{language === "en" ? "Language" : "ഭാഷ"}</span>
+                <LanguageToggle />
+              </div>
               <Link href="/dignified-aging#assessment">
                 <Button className="w-full gap-2 mb-3" data-testid="mobile-free-assessment">
-                  Free Golden Era Assessment
+                  {t("cta.assessment")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>

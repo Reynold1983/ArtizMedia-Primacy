@@ -11,14 +11,14 @@ export function LanguageToggle() {
 
   return (
     <Button
-      variant="ghost"
+      variant="outline"
       size="sm"
       onClick={toggleLanguage}
-      className="gap-2"
+      className="gap-1.5 font-medium"
       data-testid="button-language-toggle"
     >
       <Globe className="h-4 w-4" />
-      <span className="hidden sm:inline">{t("language.toggle")}</span>
+      <span>{language === "en" ? "മലയാളം" : "English"}</span>
     </Button>
   );
 }

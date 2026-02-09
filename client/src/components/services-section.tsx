@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { SERVICES } from "@/lib/constants";
 import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
+import { useLanguage } from "@/lib/language-context";
 
 const iconMap = {
   Home,
@@ -21,6 +22,7 @@ interface ServicesSectionProps {
 }
 
 export function ServicesSection({ showAll = false, title, subtitle }: ServicesSectionProps) {
+  const { t } = useLanguage();
   const displayServices = showAll ? SERVICES : SERVICES.slice(0, 4);
 
   return (
@@ -28,12 +30,12 @@ export function ServicesSection({ showAll = false, title, subtitle }: ServicesSe
       <div className="container mx-auto px-4">
         <ScrollReveal variant="fade-up">
           <div className="text-center mb-12">
-            <Badge variant="outline" className="mb-4">Our Services</Badge>
+            <Badge variant="outline" className="mb-4">{t("services.badge")}</Badge>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              {title || "Comprehensive Care Solutions"}
+              {title || t("services.title")}
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              {subtitle || "From daily assistance to specialized medical care, we provide a full spectrum of in-home healthcare services tailored to your needs."}
+              {subtitle || t("services.subtitle")}
             </p>
           </div>
         </ScrollReveal>
@@ -54,7 +56,7 @@ export function ServicesSection({ showAll = false, title, subtitle }: ServicesSe
                       <Icon className="h-6 w-6 text-primary" />
                     </div>
                     <Badge variant="secondary" className="shrink-0">
-                      From ₹{service.startingPrice}/mo
+                      {t("services.from")} ₹{service.startingPrice}{t("services.per.month")}
                     </Badge>
                   </div>
                   <CardTitle className="mt-4">{service.title}</CardTitle>
@@ -73,7 +75,7 @@ export function ServicesSection({ showAll = false, title, subtitle }: ServicesSe
                   </ul>
                   <Link href={`/services#${service.id}`}>
                     <Button variant="outline" className="w-full gap-2" data-testid={`button-learn-more-${service.id}`}>
-                      Learn More
+                      {t("services.learn.more")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </Link>
@@ -87,7 +89,7 @@ export function ServicesSection({ showAll = false, title, subtitle }: ServicesSe
           <div className="text-center mt-12">
             <Link href="/services">
               <Button variant="outline" size="lg" className="gap-2" data-testid="button-view-all-services">
-                View All Services
+                {t("services.view.all")}
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>

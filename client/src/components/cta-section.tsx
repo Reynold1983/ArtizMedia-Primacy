@@ -41,7 +41,7 @@ export function CTASection({
             <div className="flex flex-wrap gap-3">
               <Link href="/dignified-aging#assessment">
                 <Button variant="secondary" size="lg" className="gap-2" data-testid="cta-compact-assessment">
-                  Free Golden Era Assessment
+                  {t("cta.free.assessment")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
@@ -73,7 +73,7 @@ export function CTASection({
             <div className="flex flex-col sm:flex-row justify-center gap-4 mb-8">
               <Link href="/dignified-aging#assessment">
                 <Button variant="secondary" size="lg" className="w-full sm:w-auto gap-2" data-testid="cta-book-assessment">
-                  Free Golden Era Assessment
+                  {t("cta.free.assessment")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
@@ -91,7 +91,7 @@ export function CTASection({
 
             <Link href="/immediate-care">
               <button className="text-sm text-primary-foreground/70 hover:text-primary-foreground transition-colors" data-testid="cta-immediate-care">
-                Need immediate care instead? Contact our crisis support team
+                {t("cta.immediate.link")}
               </button>
             </Link>
 

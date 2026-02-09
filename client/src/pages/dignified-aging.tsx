@@ -36,6 +36,7 @@ import { SEOHead } from "@/components/seo-head";
 import { StructuredData } from "@/components/structured-data";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { useLanguage } from "@/lib/language-context";
 import {
   Form,
   FormControl,
@@ -58,53 +59,30 @@ const assessmentSchema = z.object({
 
 type AssessmentFormData = z.infer<typeof assessmentSchema>;
 
-const faqs = [
-  {
-    question: "What is the Dignified Aging approach?",
-    answer: "Dignified Aging is our philosophy that the Golden Era of life deserves the same intentional planning we give to childhood and education. Rather than waiting for a health crisis, we help families create a professional care roadmap for parents aged 65+, including comprehensive assessments, personalised care plans, and ongoing guidance\u2014all built on Australian Aged Care standards."
-  },
-  {
-    question: "Who is this service designed for?",
-    answer: "This service is designed for adult children who want to honour their aging parents with professional, dignified care. It\u2019s especially valuable for NRI families living abroad who need reliable care coordination for their parents in Kerala\u2014giving them peace of mind that their parents are supported with the same standards they\u2019d expect anywhere in the world."
-  },
-  {
-    question: "What does the free 65+ Golden Era Assessment include?",
-    answer: "The free assessment includes a comprehensive health baseline evaluation, home safety audit, lifestyle and wellbeing review, future care needs projection, and a personalised Golden Era care recommendation. Our care coordinator will contact you within 24 hours of submission to schedule the assessment."
-  },
-  {
-    question: "How is Primacy connected to Australian healthcare?",
-    answer: "Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia, bringing over 15 years of expertise. Our clinical governance, training protocols, and quality standards are all based on Australian healthcare frameworks, ensuring world-class care delivered locally."
-  },
-  {
-    question: "What areas in Kerala do you serve?",
-    answer: "We currently serve Kottayam, Ernakulam, Thrissur, Alappuzha, Idukki, and Pathanamthitta districts. We\u2019re expanding to cover more areas across Kerala to serve more families."
-  },
-  {
-    question: "How do NRI families stay updated on their parents' care?",
-    answer: "We provide a digital health portal with real-time updates, scheduled video consultations, regular health reports, and 24/7 emergency support. NRI families can stay connected with every aspect of their parents\u2019 care from anywhere in the world\u2014ensuring you\u2019re always part of your parent\u2019s Golden Era journey."
-  },
-  {
-    question: "What qualifications do your caregivers have?",
-    answer: "All our caregivers undergo a rigorous 4-step verification process including identity verification, police clearance, medical fitness certification, and character reference checks. Our nursing staff are trained to international clinical standards, ensuring the highest quality of care."
-  },
-  {
-    question: "What is the difference between Stream 1 and Stream 2?",
-    answer: "Stream 1 (Immediate Care & SIL) is for families facing an urgent situation\u2014such as a hospital discharge, sudden illness, or loss of mobility\u2014and includes Supported Independent Living for those with complex needs. Visit our dedicated Immediate Care page for more details. Stream 2 (Golden Era Planning) is the recommended path for families who want to plan ahead thoughtfully, designing how their parents will be supported and age with dignity\u2014before a crisis occurs."
-  },
-];
-
-const livingOptions = [
-  "Living alone",
-  "With spouse only",
-  "With family members",
-  "In assisted living",
-  "Currently in hospital",
-];
-
 const ageRanges = ["60-65", "65-70", "70-75", "75-80", "80-85", "85+"];
 
 export default function DignifiedAging() {
   const { toast } = useToast();
+  const { t } = useLanguage();
+
+  const faqs = [
+    { question: t("da.faq.1.q"), answer: t("da.faq.1.a") },
+    { question: t("da.faq.2.q"), answer: t("da.faq.2.a") },
+    { question: t("da.faq.3.q"), answer: t("da.faq.3.a") },
+    { question: t("da.faq.4.q"), answer: t("da.faq.4.a") },
+    { question: t("da.faq.5.q"), answer: t("da.faq.5.a") },
+    { question: t("da.faq.6.q"), answer: t("da.faq.6.a") },
+    { question: t("da.faq.7.q"), answer: t("da.faq.7.a") },
+    { question: t("da.faq.8.q"), answer: t("da.faq.8.a") },
+  ];
+
+  const livingOptions = [
+    t("form.living.alone"),
+    t("form.living.spouse"),
+    t("form.living.family"),
+    t("form.living.assisted"),
+    t("form.living.hospital"),
+  ];
 
   const form = useForm<AssessmentFormData>({
     resolver: zodResolver(assessmentSchema),
@@ -136,15 +114,15 @@ export default function DignifiedAging() {
     },
     onSuccess: () => {
       toast({
-        title: "Assessment Request Submitted!",
-        description: "Our care coordinator will contact you within 24 hours.",
+        title: t("da.assessment.success.title"),
+        description: t("da.assessment.success.desc"),
       });
       form.reset();
     },
     onError: (error: Error) => {
       toast({
-        title: "Submission Failed",
-        description: error.message || "Please try again.",
+        title: t("da.assessment.error.title"),
+        description: error.message || t("da.assessment.error.desc"),
         variant: "destructive",
       });
     },
@@ -171,32 +149,31 @@ export default function DignifiedAging() {
               <div className="max-w-3xl mx-auto text-center">
                 <Badge variant="outline" className="mb-6" data-testid="badge-golden-era">
                   <Sun className="h-3 w-3 mr-1" />
-                  Planning the Golden Era of Life
+                  {t("da.badge")}
                 </Badge>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight">
-                  Dignified Aging{" "}
-                  <span className="text-primary block mt-2">The Golden Era of Life</span>
+                  {t("da.title.1")}{" "}
+                  <span className="text-primary block mt-2">{t("da.title.2")}</span>
                 </h1>
                 <div className="max-w-2xl mx-auto space-y-4 mb-10">
                   <p className="text-lg md:text-xl text-muted-foreground leading-relaxed italic">
-                    Our parents gave us everything\u2014love, protection, guidance, and sacrifice.
-                    They planned our childhood, our education, and our future with care.
+                    {t("da.desc.1")}
                   </p>
                   <p className="text-lg md:text-xl font-medium">
-                    Now, life offers us a rare opportunity:{" "}
-                    <span className="text-primary">to thoughtfully and professionally plan their Golden Era.</span>
+                    {t("da.desc.2")}{" "}
+                    <span className="text-primary">{t("da.desc.3")}</span>
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="#assessment">
                     <Button size="lg" className="gap-2" data-testid="button-hero-assessment">
-                      Free 65+ Golden Era Assessment
+                      {t("da.btn.assessment")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </a>
                   <Link href="/immediate-care">
                     <Button size="lg" variant="outline" data-testid="button-explore-streams">
-                      Explore Care Streams
+                      {t("da.btn.explore")}
                     </Button>
                   </Link>
                 </div>
@@ -210,28 +187,25 @@ export default function DignifiedAging() {
             <div className="grid gap-12 lg:grid-cols-2 items-center">
               <ScrollReveal variant="fade-right">
                 <div>
-                  <Badge variant="secondary" className="mb-4">Our Belief</Badge>
+                  <Badge variant="secondary" className="mb-4">{t("da.belief.badge")}</Badge>
                   <h2 className="text-3xl font-bold mb-4">
-                    Aging Should Be a Time of Dignity, Comfort & Confidence
+                    {t("da.belief.title")}
                   </h2>
                   <p className="text-muted-foreground mb-6 leading-relaxed">
-                    At Primacy In-Home Care, we believe aging should never be defined by uncertainty or crisis.
-                    Our Dignified Aging approach supports families to care for their parents with the same intention
-                    and respect they once gave us.
+                    {t("da.belief.desc")}
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    We do this through two carefully designed care streams, supporting both
-                    urgent needs and future-focused planning.
+                    {t("da.belief.desc.2")}
                   </p>
                 </div>
               </ScrollReveal>
               <ScrollReveal variant="fade-left" delay={200}>
               <div className="space-y-4">
                 {[
-                  { icon: Shield, text: "Australian clinical governance expertise" },
-                  { icon: Users, text: "15+ years of proven clinical governance" },
-                  { icon: Heart, text: "Care that honours a lifetime of sacrifice" },
-                  { icon: Home, text: "Delivered in familiar home surroundings" },
+                  { icon: Shield, text: t("da.belief.1") },
+                  { icon: Users, text: t("da.belief.2") },
+                  { icon: Heart, text: t("da.belief.3") },
+                  { icon: Home, text: t("da.belief.4") },
                 ].map((item, index) => (
                   <div key={index} className="flex items-center gap-4 p-4 bg-background rounded-md">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10">
@@ -250,13 +224,12 @@ export default function DignifiedAging() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
-                <Badge variant="outline" className="mb-4">The Care Streams</Badge>
+                <Badge variant="outline" className="mb-4">{t("da.streams.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Two Pathways to Dignified Care
+                  {t("da.streams.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Whether you're responding to an immediate need or planning proactively,
-                  we have the right pathway for your family.
+                  {t("da.streams.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -265,20 +238,19 @@ export default function DignifiedAging() {
               <div className="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
                 <Card className="hover-elevate" data-testid="stream-overview-card-1">
                   <CardHeader>
-                    <Badge variant="secondary" className="w-fit">Stream 1</Badge>
-                    <CardTitle className="mt-2">Immediate Care & SIL</CardTitle>
+                    <Badge variant="secondary" className="w-fit">{t("da.streams.stream1.badge")}</Badge>
+                    <CardTitle className="mt-2">{t("da.streams.stream1.title")}</CardTitle>
                   </CardHeader>
                   <CardContent>
                     <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
-                      Rapid, compassionate support for families facing urgent care situations
-                      including crisis intervention, hospital transitions, and Supported Independent Living.
+                      {t("da.streams.stream1.desc")}
                     </p>
                     <p className="text-sm font-medium italic mb-6">
-                      When care is needed now, you are not alone.
+                      {t("da.streams.stream1.quote")}
                     </p>
                     <Link href="/immediate-care">
                       <Button variant="outline" className="gap-2 w-full" data-testid="button-stream1-learn-more">
-                        Learn More
+                        {t("da.streams.stream1.btn")}
                         <ArrowRight className="h-4 w-4" />
                       </Button>
                     </Link>
@@ -288,22 +260,21 @@ export default function DignifiedAging() {
                 <Card className="border-primary hover-elevate" data-testid="stream-overview-card-2">
                   <CardHeader>
                     <div className="flex flex-wrap items-center gap-2">
-                      <Badge variant="secondary" className="w-fit">Stream 2</Badge>
-                      <Badge>You Are Here</Badge>
+                      <Badge variant="secondary" className="w-fit">{t("da.streams.stream2.badge")}</Badge>
+                      <Badge>{t("da.streams.stream2.here")}</Badge>
                     </div>
-                    <CardTitle className="mt-2">Dignified Aging & Care Planning</CardTitle>
+                    <CardTitle className="mt-2">{t("da.streams.stream2.title")}</CardTitle>
                   </CardHeader>
                   <CardContent>
                     <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
-                      Proactive assessments, personalised care roadmaps, and ongoing coordination
-                      designed to help families plan the Golden Era with intention and dignity.
+                      {t("da.streams.stream2.desc")}
                     </p>
                     <p className="text-sm font-medium italic mb-6">
-                      Aging well is not about reacting to crisis. It's about planning with intention.
+                      {t("da.streams.stream2.quote")}
                     </p>
                     <a href="#assessment">
                       <Button className="gap-2 w-full" data-testid="button-stream2-cta">
-                        Book Free Golden Era Assessment
+                        {t("da.streams.stream2.btn")}
                         <ArrowRight className="h-4 w-4" />
                       </Button>
                     </a>
@@ -315,8 +286,7 @@ export default function DignifiedAging() {
             <ScrollReveal variant="fade-up" delay={300}>
               <div className="max-w-3xl mx-auto mt-10 text-center" data-testid="connector-message">
                 <p className="text-muted-foreground leading-relaxed italic">
-                  Whether care is needed urgently or planned thoughtfully, Primacy In-Home Care provides
-                  continuity, dignity, and professional support at every stage.
+                  {t("da.streams.connector")}
                 </p>
               </div>
             </ScrollReveal>
@@ -327,22 +297,22 @@ export default function DignifiedAging() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center mb-10">
-                <Badge className="mb-4">Step 1</Badge>
+                <Badge className="mb-4">{t("da.step1.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Dignified Aging Assessment
+                  {t("da.step1.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  A comprehensive evaluation of your parent's health, independence, and future care needs
+                  {t("da.step1.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
             <ScrollReveal variant="fade-up" delay={200}>
               <div className="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
                 {[
-                  { icon: Stethoscope, text: "Holistic assessments covering health, mobility, lifestyle, and wellbeing" },
-                  { icon: Search, text: "Identification of current and future support needs" },
-                  { icon: Shield, text: "Risk assessment and early intervention planning" },
-                  { icon: Users, text: "Respectful, collaborative conversations with individuals and families" },
+                  { icon: Stethoscope, text: t("da.step1.1") },
+                  { icon: Search, text: t("da.step1.2") },
+                  { icon: Shield, text: t("da.step1.3") },
+                  { icon: Users, text: t("da.step1.4") },
                 ].map((item, index) => (
                   <Card key={index} className="hover-elevate">
                     <CardContent className="pt-6">
@@ -364,22 +334,22 @@ export default function DignifiedAging() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center mb-10">
-                <Badge className="mb-4">Step 2</Badge>
+                <Badge className="mb-4">{t("da.step2.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Care Planning Services
+                  {t("da.step2.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Personalised care roadmaps designed around your family's values and goals
+                  {t("da.step2.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
             <ScrollReveal variant="fade-up" delay={200}>
               <div className="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
                 {[
-                  { icon: FileText, text: "Personalised care roadmaps aligned with individual preferences" },
-                  { icon: Clock, text: "Short-term and long-term care planning" },
-                  { icon: RefreshCw, text: "Transition planning for changing needs" },
-                  { icon: Shield, text: "Avoidance of crisis-driven decisions" },
+                  { icon: FileText, text: t("da.step2.1") },
+                  { icon: Clock, text: t("da.step2.2") },
+                  { icon: RefreshCw, text: t("da.step2.3") },
+                  { icon: Shield, text: t("da.step2.4") },
                 ].map((item, index) => (
                   <Card key={index} className="hover-elevate">
                     <CardContent className="pt-6">
@@ -401,22 +371,22 @@ export default function DignifiedAging() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center mb-10">
-                <Badge className="mb-4">Step 3</Badge>
+                <Badge className="mb-4">{t("da.step3.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Care Coordination Services
+                  {t("da.step3.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Seamless coordination between your family, care providers, and clinicians
+                  {t("da.step3.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
             <ScrollReveal variant="fade-up" delay={200}>
               <div className="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto">
                 {[
-                  { icon: Users, text: "Coordination of formal and informal supports" },
-                  { icon: RefreshCw, text: "Ongoing review and adjustment of care plans" },
-                  { icon: UserCheck, text: "Liaison with families, providers, and clinicians" },
-                  { icon: Activity, text: "Ensuring services remain aligned as needs evolve" },
+                  { icon: Users, text: t("da.step3.1") },
+                  { icon: RefreshCw, text: t("da.step3.2") },
+                  { icon: UserCheck, text: t("da.step3.3") },
+                  { icon: Activity, text: t("da.step3.4") },
                 ].map((item, index) => (
                   <Card key={index} className="hover-elevate">
                     <CardContent className="pt-6">
@@ -439,17 +409,17 @@ export default function DignifiedAging() {
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center mb-10">
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Who Is Stream 2 For?
+                  {t("da.audience.title")}
                 </h2>
               </div>
             </ScrollReveal>
             <ScrollReveal variant="fade-up" delay={200}>
               <div className="grid gap-6 sm:grid-cols-2 max-w-4xl mx-auto">
                 {[
-                  "Older adults living independently",
-                  "Families wanting to plan their parents' future care early",
-                  "Individuals not in crisis but wanting clarity and structure",
-                  "People seeking coordinated, long-term support rather than ad-hoc services",
+                  t("da.audience.1"),
+                  t("da.audience.2"),
+                  t("da.audience.3"),
+                  t("da.audience.4"),
                 ].map((audience, index) => (
                   <Card key={index} className="hover-elevate" data-testid={`audience-card-${index}`}>
                     <CardContent className="pt-6">
@@ -469,13 +439,12 @@ export default function DignifiedAging() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center mb-12">
-                <Badge variant="outline" className="mb-4">The Australian Edge</Badge>
+                <Badge variant="outline" className="mb-4">{t("da.australian.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Australian Standards, Kerala Care
+                  {t("da.australian.title")}
                 </h2>
                 <p className="text-muted-foreground">
-                  Primacy In-Home Care (India) is the direct operational partner of Primacy Care Australia,
-                  bringing over 15 years of expertise and Australian clinical governance to Kerala.
+                  {t("da.australian.desc")}
                 </p>
               </div>
             </ScrollReveal>
@@ -484,16 +453,16 @@ export default function DignifiedAging() {
             <div className="grid gap-6 md:grid-cols-3">
               {[
                 {
-                  title: "Clinical Governance",
-                  description: "Australian healthcare protocols and quality assurance standards.",
+                  title: t("da.australian.1.title"),
+                  description: t("da.australian.1.desc"),
                 },
                 {
-                  title: "Verified Staff",
-                  description: "100% background-checked and professionally trained caregivers.",
+                  title: t("da.australian.2.title"),
+                  description: t("da.australian.2.desc"),
                 },
                 {
-                  title: "Dignity & Autonomy",
-                  description: "Care that respects independence and personal choices.",
+                  title: t("da.australian.3.title"),
+                  description: t("da.australian.3.desc"),
                 },
               ].map((item, index) => (
                 <Card key={index} className="text-center hover-elevate">
@@ -519,26 +488,25 @@ export default function DignifiedAging() {
               <div className="max-w-3xl mx-auto text-center">
                 <Sparkles className="h-10 w-10 mx-auto mb-6 opacity-80" />
                 <h2 className="text-3xl md:text-4xl font-bold mb-6" data-testid="heading-gratitude">
-                  One Moment of Gratitude. One Professional Plan.
+                  {t("da.gratitude.title")}
                 </h2>
                 <p className="text-lg md:text-xl text-primary-foreground/90 mb-4 leading-relaxed italic">
-                  Your parents once planned your life with love.
+                  {t("da.gratitude.desc.3")}
                 </p>
                 <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 leading-relaxed">
-                  Now, you can return that care\u2014by planning their Golden Era with
-                  intention, dignity, and professional guidance.
+                  {t("da.gratitude.desc.4")}
                 </p>
                 <div className="bg-primary-foreground/10 rounded-md p-6 mb-8">
                   <p className="text-lg font-medium leading-relaxed">
-                    At Primacy In-Home Care, we don't just provide services.{" "}
+                    {t("da.gratitude.desc.5")}{" "}
                     <span className="text-primary-foreground font-bold">
-                      We help families honour a lifetime of care.
+                      {t("da.gratitude.desc.6")}
                     </span>
                   </p>
                 </div>
                 <a href="#assessment">
                   <Button variant="secondary" size="lg" className="gap-2" data-testid="button-gratitude-cta">
-                    Begin Your Parents' Golden Era
+                    {t("da.gratitude.btn.2")}
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </a>
@@ -551,12 +519,12 @@ export default function DignifiedAging() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
-                <Badge variant="outline" className="mb-4">Common Questions</Badge>
+                <Badge variant="outline" className="mb-4">{t("da.faq.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Frequently Asked Questions
+                  {t("da.faq.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Everything you need to know about our Dignified Aging approach and the Golden Era care streams.
+                  {t("da.faq.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -585,13 +553,12 @@ export default function DignifiedAging() {
             <div className="max-w-2xl mx-auto">
               <ScrollReveal variant="fade-up">
                 <div className="text-center mb-8">
-                  <Badge variant="outline" className="mb-4">Free Assessment</Badge>
+                  <Badge variant="outline" className="mb-4">{t("da.assessment.badge")}</Badge>
                   <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                    65+ Golden Era Assessment
+                    {t("da.assessment.title")}
                   </h2>
                   <p className="text-muted-foreground">
-                    Complete this form and our care coordinator will contact you within
-                    24 hours to schedule a comprehensive assessment.
+                    {t("da.assessment.subtitle")}
                   </p>
                 </div>
               </ScrollReveal>
@@ -602,16 +569,16 @@ export default function DignifiedAging() {
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                       <div className="space-y-4">
-                        <h3 className="font-semibold border-b pb-2">Your Information</h3>
+                        <h3 className="font-semibold border-b pb-2">{t("da.assessment.form.your.info")}</h3>
                         <div className="grid gap-4 sm:grid-cols-2">
                           <FormField
                             control={form.control}
                             name="requesterName"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel>Your Name</FormLabel>
+                                <FormLabel>{t("da.assessment.form.name")}</FormLabel>
                                 <FormControl>
-                                  <Input placeholder="Your full name" {...field} data-testid="input-requester-name" />
+                                  <Input placeholder={t("da.assessment.form.name.placeholder")} {...field} data-testid="input-requester-name" />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -622,9 +589,9 @@ export default function DignifiedAging() {
                             name="requesterLocation"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel>Your Location</FormLabel>
+                                <FormLabel>{t("da.assessment.form.location.label")}</FormLabel>
                                 <FormControl>
-                                  <Input placeholder="City, Country" {...field} data-testid="input-requester-location" />
+                                  <Input placeholder={t("da.assessment.form.location.placeholder")} {...field} data-testid="input-requester-location" />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -637,9 +604,9 @@ export default function DignifiedAging() {
                             name="requesterEmail"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel>Email</FormLabel>
+                                <FormLabel>{t("da.assessment.form.email.label")}</FormLabel>
                                 <FormControl>
-                                  <Input type="email" placeholder="your@email.com" {...field} data-testid="input-requester-email" />
+                                  <Input type="email" placeholder={t("da.assessment.form.email.placeholder")} {...field} data-testid="input-requester-email" />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -650,9 +617,9 @@ export default function DignifiedAging() {
                             name="requesterPhone"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel>Phone (with country code)</FormLabel>
+                                <FormLabel>{t("da.assessment.form.phone.label")}</FormLabel>
                                 <FormControl>
-                                  <Input type="tel" placeholder="+1 234 567 8900" {...field} data-testid="input-requester-phone" />
+                                  <Input type="tel" placeholder={t("da.assessment.form.phone.placeholder")} {...field} data-testid="input-requester-phone" />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -662,18 +629,18 @@ export default function DignifiedAging() {
                       </div>
 
                       <div className="space-y-4">
-                        <h3 className="font-semibold border-b pb-2">Parent's Information</h3>
+                        <h3 className="font-semibold border-b pb-2">{t("da.assessment.form.parent.info")}</h3>
                         <div className="grid gap-4 sm:grid-cols-2">
                           <FormField
                             control={form.control}
                             name="parentAge"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel>Parent's Age Range</FormLabel>
+                                <FormLabel>{t("da.assessment.form.age")}</FormLabel>
                                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                                   <FormControl>
                                     <SelectTrigger data-testid="select-parent-age">
-                                      <SelectValue placeholder="Select age range" />
+                                      <SelectValue placeholder={t("da.assessment.form.age.select")} />
                                     </SelectTrigger>
                                   </FormControl>
                                   <SelectContent>
@@ -693,9 +660,9 @@ export default function DignifiedAging() {
                             name="parentLocation"
                             render={({ field }) => (
                               <FormItem>
-                                <FormLabel>Parent's Location in Kerala</FormLabel>
+                                <FormLabel>{t("da.assessment.form.parent.location")}</FormLabel>
                                 <FormControl>
-                                  <Input placeholder="City/District" {...field} data-testid="input-parent-location" />
+                                  <Input placeholder={t("da.assessment.form.parent.location.placeholder")} {...field} data-testid="input-parent-location" />
                                 </FormControl>
                                 <FormMessage />
                               </FormItem>
@@ -707,11 +674,11 @@ export default function DignifiedAging() {
                           name="livingArrangement"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Current Living Arrangement</FormLabel>
+                              <FormLabel>{t("da.assessment.form.living.label")}</FormLabel>
                               <Select onValueChange={field.onChange} defaultValue={field.value}>
                                 <FormControl>
                                   <SelectTrigger data-testid="select-living-arrangement">
-                                    <SelectValue placeholder="Select arrangement" />
+                                    <SelectValue placeholder={t("da.assessment.form.living.select")} />
                                   </SelectTrigger>
                                 </FormControl>
                                 <SelectContent>
@@ -731,10 +698,10 @@ export default function DignifiedAging() {
                           name="currentConcerns"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Current Concerns (Optional)</FormLabel>
+                              <FormLabel>{t("da.assessment.form.concerns")}</FormLabel>
                               <FormControl>
                                 <Textarea
-                                  placeholder="Any specific health concerns or care needs you'd like us to know about..."
+                                  placeholder={t("da.assessment.form.concerns.placeholder")}
                                   className="resize-none"
                                   {...field}
                                   data-testid="textarea-concerns"
@@ -755,19 +722,18 @@ export default function DignifiedAging() {
                         {mutation.isPending ? (
                           <>
                             <Loader2 className="h-4 w-4 animate-spin" />
-                            Submitting...
+                            {t("da.assessment.form.submitting")}
                           </>
                         ) : (
                           <>
-                            Request Free Golden Era Assessment
+                            {t("da.assessment.form.submit.2")}
                             <ArrowRight className="h-4 w-4" />
                           </>
                         )}
                       </Button>
 
                       <p className="text-xs text-center text-muted-foreground">
-                        By submitting, you agree to be contacted by our care team.
-                        This is a free, no-obligation assessment.
+                        {t("da.assessment.form.disclaimer")}
                       </p>
                     </form>
                   </Form>

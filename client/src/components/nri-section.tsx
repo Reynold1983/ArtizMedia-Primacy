@@ -5,31 +5,34 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import nriFamilyImage from "@/assets/images/nri-family.jpg";
 import { ScrollReveal } from "@/components/scroll-reveal";
-
-const features = [
-  {
-    icon: Smartphone,
-    title: "Real-Time Health Reports",
-    description: "Access daily health updates, vital readings, and care notes through our digital health portal.",
-  },
-  {
-    icon: Video,
-    title: "Video Consultations",
-    description: "Schedule video calls with our medical team and see your loved ones anytime.",
-  },
-  {
-    icon: Bell,
-    title: "Instant Alerts",
-    description: "Receive immediate notifications for any health changes or emergencies.",
-  },
-  {
-    icon: Clock,
-    title: "24/7 Emergency Support",
-    description: "Round-the-clock support for any urgent situations, no matter your time zone.",
-  },
-];
+import { useLanguage } from "@/lib/language-context";
 
 export function NRISection() {
+  const { t } = useLanguage();
+
+  const features = [
+    {
+      icon: Smartphone,
+      title: t("nri.feature.1.title"),
+      description: t("nri.feature.1.desc"),
+    },
+    {
+      icon: Video,
+      title: t("nri.feature.2.title"),
+      description: t("nri.feature.2.desc"),
+    },
+    {
+      icon: Bell,
+      title: t("nri.feature.3.title"),
+      description: t("nri.feature.3.desc"),
+    },
+    {
+      icon: Clock,
+      title: t("nri.feature.4.title"),
+      description: t("nri.feature.4.desc"),
+    },
+  ];
+
   return (
     <section className="py-16 md:py-24">
       <div className="container mx-auto px-4">
@@ -49,8 +52,8 @@ export function NRISection() {
                     <Shield className="h-5 w-5 text-green-600 dark:text-green-400" />
                   </div>
                   <div>
-                    <p className="font-semibold text-sm">Peace of Mind</p>
-                    <p className="text-xs text-muted-foreground">For families worldwide</p>
+                    <p className="font-semibold text-sm">{t("nri.peace")}</p>
+                    <p className="text-xs text-muted-foreground">{t("nri.peace.subtitle")}</p>
                   </div>
                 </div>
               </CardContent>
@@ -59,13 +62,12 @@ export function NRISection() {
 
           <div>
             <ScrollReveal variant="fade-up">
-              <Badge variant="outline" className="mb-4">For NRI Families</Badge>
+              <Badge variant="outline" className="mb-4">{t("nri.badge")}</Badge>
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Stay Connected, Stay Informed
+                {t("nri.title")}
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Living abroad shouldn't mean being disconnected from your parents' care. 
-                Our Bridge Care service keeps you involved in every aspect of their wellbeing.
+                {t("nri.subtitle")}
               </p>
             </ScrollReveal>
 
@@ -88,13 +90,13 @@ export function NRISection() {
             <div className="flex flex-wrap gap-4">
               <Link href="/overseas-family">
                 <Button className="gap-2" data-testid="button-learn-nri">
-                  Learn More
+                  {t("nri.learn.more")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
               <Link href="/dignified-aging#assessment">
                 <Button variant="outline" data-testid="button-nri-assessment">
-                  Free Golden Era Assessment
+                  {t("nri.assessment")}
                 </Button>
               </Link>
             </div>

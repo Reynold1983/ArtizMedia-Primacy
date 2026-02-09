@@ -20,58 +20,61 @@ import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
 import { SEOHead } from "@/components/seo-head";
 import { StructuredData } from "@/components/structured-data";
 import { PHONE_NUMBER, WHATSAPP_NUMBER, EMAIL } from "@/lib/constants";
-
-const services = [
-  {
-    icon: Home,
-    title: "Supported Independent Living (SIL)",
-    items: [
-      "24/7 or rostered support in shared or individual living",
-      "Assistance with daily living, personal care, and routines",
-      "Support that promotes independence while ensuring safety",
-      "Structured care environments for participants with complex needs",
-    ],
-  },
-  {
-    icon: AlertTriangle,
-    title: "Crisis Intervention & Immediate Support",
-    items: [
-      "Rapid response to unplanned care needs",
-      "Short-term intensive support during health or behavioural crises",
-      "Stabilisation support to prevent hospital readmission",
-    ],
-  },
-  {
-    icon: Hospital,
-    title: "Hospital Transition & Discharge Support",
-    items: [
-      "Coordination with hospitals, clinicians, and families",
-      "Safe transition from hospital to home or supported accommodation",
-      "Medication support, wound care, and recovery assistance",
-      "Risk reduction and continuity of care post-discharge",
-    ],
-  },
-  {
-    icon: Stethoscope,
-    title: "In-Home Nursing & Clinical Care",
-    items: [
-      "Nursing-led care delivered at home",
-      "Post-surgical and post-acute care",
-      "Medication management and monitoring",
-      "Complex care support under professional supervision",
-    ],
-  },
-];
-
-const audienceItems = [
-  "Individuals experiencing a sudden decline in health or independence",
-  "Individuals requiring Supported Independent Living (SIL)",
-  "People transitioning from hospital back to home",
-  "Families needing urgent or short-term intensive care support",
-  "Individuals requiring clinical or nursing-led in-home care",
-];
+import { useLanguage } from "@/lib/language-context";
 
 export default function ImmediateCare() {
+  const { t } = useLanguage();
+
+  const services = [
+    {
+      icon: Home,
+      title: t("immediate.sil.title"),
+      items: [
+        t("immediate.sil.1"),
+        t("immediate.sil.2"),
+        t("immediate.sil.3"),
+        t("immediate.sil.4"),
+      ],
+    },
+    {
+      icon: AlertTriangle,
+      title: t("immediate.crisis.title"),
+      items: [
+        t("immediate.crisis.1"),
+        t("immediate.crisis.2"),
+        t("immediate.crisis.3"),
+      ],
+    },
+    {
+      icon: Hospital,
+      title: t("immediate.hospital.title"),
+      items: [
+        t("immediate.hospital.1"),
+        t("immediate.hospital.2"),
+        t("immediate.hospital.3"),
+        t("immediate.hospital.4"),
+      ],
+    },
+    {
+      icon: Stethoscope,
+      title: t("immediate.nursing.title"),
+      items: [
+        t("immediate.nursing.1"),
+        t("immediate.nursing.2"),
+        t("immediate.nursing.3"),
+        t("immediate.nursing.4"),
+      ],
+    },
+  ];
+
+  const audienceItems = [
+    t("immediate.audience.1"),
+    t("immediate.audience.2"),
+    t("immediate.audience.3"),
+    t("immediate.audience.4"),
+    t("immediate.audience.5"),
+  ];
+
   return (
     <>
       <SEOHead
@@ -89,33 +92,31 @@ export default function ImmediateCare() {
               <div className="max-w-3xl mx-auto text-center">
                 <Badge variant="outline" className="mb-6" data-testid="badge-immediate-safety">
                   <Shield className="h-3 w-3 mr-1" />
-                  Immediate Safety & Stability
+                  {t("immediate.badge")}
                 </Badge>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight">
-                  When Care Cannot Wait{" "}
-                  <span className="text-primary block mt-2">We're Here Now</span>
+                  {t("immediate.title.1")}{" "}
+                  <span className="text-primary block mt-2">{t("immediate.title.2")}</span>
                 </h1>
                 <div className="max-w-2xl mx-auto space-y-4 mb-10">
                   <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-                    In moments of urgency, when health changes suddenly or a loved one needs
-                    immediate professional support, you deserve a team that responds with
-                    compassion, clarity, and clinical expertise.
+                    {t("immediate.desc")}
                   </p>
                   <p className="text-lg md:text-xl font-medium">
-                    When care is needed now,{" "}
-                    <span className="text-primary">you are not alone.</span>
+                    {t("immediate.emphasis")}{" "}
+                    <span className="text-primary">{t("immediate.emphasis.2")}</span>
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="#contact-form">
                     <Button size="lg" className="gap-2" data-testid="button-hero-immediate-support">
-                      Need Immediate Support
+                      {t("immediate.btn.support")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </a>
                   <a href="#services">
                     <Button size="lg" variant="outline" data-testid="button-hero-discharge-support">
-                      Hospital Discharge Support
+                      {t("immediate.btn.hospital")}
                     </Button>
                   </a>
                 </div>
@@ -129,29 +130,25 @@ export default function ImmediateCare() {
             <div className="grid gap-12 lg:grid-cols-2 items-center">
               <ScrollReveal variant="fade-right">
                 <div>
-                  <Badge variant="secondary" className="mb-4" data-testid="badge-commitment">Our Commitment</Badge>
+                  <Badge variant="secondary" className="mb-4" data-testid="badge-commitment">{t("immediate.purpose.badge")}</Badge>
                   <h2 className="text-3xl font-bold mb-4">
-                    Safety, Stability & Dignity During Crisis
+                    {t("immediate.purpose.title")}
                   </h2>
                   <p className="text-muted-foreground mb-6 leading-relaxed">
-                    At Primacy In-Home Care, we understand that care needs don't always follow a plan.
-                    Whether it's a sudden health event, a hospital discharge, or an escalating care
-                    requirement, our team is equipped to respond swiftly and professionally.
+                    {t("immediate.purpose.desc.1")}
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Stream 1 addresses urgent, high-need, and transition-based care, ensuring that
-                    individuals and families receive the right support at the right time, without
-                    compromising on quality or dignity.
+                    {t("immediate.purpose.desc.2")}
                   </p>
                 </div>
               </ScrollReveal>
               <ScrollReveal variant="fade-left" delay={200}>
                 <div className="space-y-4">
                   {[
-                    { icon: Shield, text: "Rapid response within hours, not days" },
-                    { icon: Users, text: "24/7 clinical support availability" },
-                    { icon: Heart, text: "Seamless hospital-to-home transitions" },
-                    { icon: Home, text: "Dignified care in familiar surroundings" },
+                    { icon: Shield, text: t("immediate.purpose.feature.1") },
+                    { icon: Users, text: t("immediate.purpose.feature.2") },
+                    { icon: Heart, text: t("immediate.purpose.feature.3") },
+                    { icon: Home, text: t("immediate.purpose.feature.4") },
                   ].map((item, index) => (
                     <div key={index} className="flex items-center gap-4 p-4 bg-background rounded-md" data-testid={`purpose-feature-${index}`}>
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary/10">
@@ -170,13 +167,12 @@ export default function ImmediateCare() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
-                <Badge variant="outline" className="mb-4" data-testid="badge-services">Our Services</Badge>
+                <Badge variant="outline" className="mb-4" data-testid="badge-services">{t("immediate.services.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Immediate Care & SIL Services
+                  {t("immediate.services.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Comprehensive support designed to stabilise, protect, and empower individuals
-                  during their most critical moments.
+                  {t("immediate.services.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -213,11 +209,10 @@ export default function ImmediateCare() {
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Who Is Stream 1 For?
+                  {t("immediate.audience.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Our immediate care and SIL services are designed for individuals and families
-                  facing these circumstances.
+                  {t("immediate.audience.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -240,19 +235,18 @@ export default function ImmediateCare() {
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center">
                 <p className="text-xl md:text-2xl font-medium leading-relaxed mb-8 italic">
-                  "Whether care is needed urgently or planned thoughtfully, Primacy In-Home Care
-                  provides continuity, dignity, and professional support at every stage."
+                  {t("immediate.connector.quote")}
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="#contact-form">
                     <Button size="lg" variant="secondary" className="gap-2" data-testid="button-connector-support">
-                      Get Immediate Support
+                      {t("immediate.connector.btn.support")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </a>
                   <Link href="/dignified-aging">
                     <Button size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground backdrop-blur-sm" data-testid="button-connector-golden-era">
-                      Explore Golden Era Planning
+                      {t("immediate.connector.btn.golden")}
                     </Button>
                   </Link>
                 </div>
@@ -266,10 +260,10 @@ export default function ImmediateCare() {
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                  Need Immediate Support?
+                  {t("immediate.contact.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Our care team is available to respond quickly. Reach out now.
+                  {t("immediate.contact.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -280,7 +274,7 @@ export default function ImmediateCare() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-md bg-primary/10 mx-auto mb-4">
                     <Phone className="h-6 w-6 text-primary" />
                   </div>
-                  <h3 className="font-semibold mb-2">Call Us</h3>
+                  <h3 className="font-semibold mb-2">{t("immediate.contact.call")}</h3>
                   <a
                     href={`tel:${PHONE_NUMBER.replace(/\s/g, "")}`}
                     className="text-primary font-medium"
@@ -289,7 +283,7 @@ export default function ImmediateCare() {
                     {PHONE_NUMBER}
                   </a>
                   <p className="text-sm text-muted-foreground mt-2">
-                    Speak to a care coordinator now
+                    {t("immediate.contact.call.desc")}
                   </p>
                 </CardContent>
               </Card>
@@ -299,7 +293,7 @@ export default function ImmediateCare() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-md bg-primary/10 mx-auto mb-4">
                     <MessageCircle className="h-6 w-6 text-primary" />
                   </div>
-                  <h3 className="font-semibold mb-2">WhatsApp</h3>
+                  <h3 className="font-semibold mb-2">{t("immediate.contact.whatsapp")}</h3>
                   <a
                     href={`https://wa.me/${WHATSAPP_NUMBER}`}
                     target="_blank"
@@ -307,10 +301,10 @@ export default function ImmediateCare() {
                     className="text-primary font-medium"
                     data-testid="link-whatsapp"
                   >
-                    Message Us
+                    {t("immediate.contact.whatsapp.btn")}
                   </a>
                   <p className="text-sm text-muted-foreground mt-2">
-                    Quick response via WhatsApp
+                    {t("immediate.contact.whatsapp.desc")}
                   </p>
                 </CardContent>
               </Card>
@@ -320,7 +314,7 @@ export default function ImmediateCare() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-md bg-primary/10 mx-auto mb-4">
                     <Mail className="h-6 w-6 text-primary" />
                   </div>
-                  <h3 className="font-semibold mb-2">Email</h3>
+                  <h3 className="font-semibold mb-2">{t("immediate.contact.email")}</h3>
                   <a
                     href={`mailto:${EMAIL}`}
                     className="text-primary font-medium"
@@ -329,7 +323,7 @@ export default function ImmediateCare() {
                     {EMAIL}
                   </a>
                   <p className="text-sm text-muted-foreground mt-2">
-                    Send us your enquiry
+                    {t("immediate.contact.email.desc")}
                   </p>
                 </CardContent>
               </Card>
@@ -339,7 +333,7 @@ export default function ImmediateCare() {
               <div className="text-center">
                 <Link href="/contact">
                   <Button variant="outline" className="gap-2" data-testid="button-sil-enquiries">
-                    Or explore our SIL Enquiries
+                    {t("immediate.contact.sil.enquiries")}
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>

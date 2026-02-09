@@ -20,96 +20,90 @@ import { PartnershipSection } from "@/components/partnership-section";
 import { TeamSection } from "@/components/team-section";
 import { CTASection } from "@/components/cta-section";
 import { ScrollReveal, StaggerChildren } from "@/components/scroll-reveal";
-
-const philosophyPillars = [
-  {
-    icon: HandHeart,
-    title: "Care Is a Relationship",
-    description:
-      "We believe care is not just a service. It is a meaningful relationship built on trust, understanding, and genuine concern for wellbeing.",
-  },
-  {
-    icon: Shield,
-    title: "Independence & Respect",
-    description:
-      "Every individual deserves the right to live with independence, make their own choices, and be treated with dignity at every stage of life.",
-  },
-  {
-    icon: Users,
-    title: "Families as Partners",
-    description:
-      "Families are not observers in the care journey. They are active partners, and we work alongside them to ensure care reflects their values.",
-  },
-  {
-    icon: Globe,
-    title: "Cultural Sensitivity",
-    description:
-      "We honour personal values, cultural traditions, and individual preferences, delivering care that feels familiar and respectful.",
-  },
-];
-
-const stream1Services = [
-  "Supported Independent Living (SIL)",
-  "Crisis intervention and rapid in-home support",
-  "Hospital discharge and transition care",
-  "In-home nursing and clinical care",
-];
-
-const stream1Audience = [
-  "Individuals experiencing sudden health decline",
-  "People transitioning from hospital to home",
-  "Families facing urgent care needs",
-  "Individuals requiring structured Supported Independent Living",
-];
-
-const stream2Services = [
-  "Dignified aging assessments",
-  "Personalised care planning services",
-  "Ongoing care coordination",
-  "Long-term support planning",
-];
-
-const stream2Audience = [
-  "Families who want to plan care proactively",
-  "Adult children coordinating care for aging parents",
-  "NRI families managing care from abroad",
-  "Individuals approaching retirement seeking guidance",
-];
-
-const valueProps = [
-  {
-    icon: Heart,
-    title: "Family-Centred Approach",
-    description:
-      "Every care plan is built around the family, ensuring loved ones are informed, included, and empowered at every step.",
-  },
-  {
-    icon: Award,
-    title: "Professional & Clinical Standards",
-    description:
-      "Backed by 15+ years of Australian healthcare experience and internationally aligned clinical governance.",
-  },
-  {
-    icon: Globe,
-    title: "Cultural Sensitivity",
-    description:
-      "We understand Kerala's cultural values and traditions, delivering care that respects language, customs, and family dynamics.",
-  },
-  {
-    icon: Shield,
-    title: "Respect for Independence",
-    description:
-      "Our care promotes autonomy and dignity, empowering individuals to live safely and independently in their own home.",
-  },
-  {
-    icon: Handshake,
-    title: "Long-Term Partnership",
-    description:
-      "We are not a one-time service. We build lasting relationships with families, providing continuity and trust over time.",
-  },
-];
+import { useLanguage } from "@/lib/language-context";
 
 export default function About() {
+  const { t } = useLanguage();
+
+  const philosophyPillars = [
+    {
+      icon: HandHeart,
+      title: t("about.philosophy.1.title"),
+      description: t("about.philosophy.1.desc"),
+    },
+    {
+      icon: Shield,
+      title: t("about.philosophy.2.title"),
+      description: t("about.philosophy.2.desc"),
+    },
+    {
+      icon: Users,
+      title: t("about.philosophy.3.title"),
+      description: t("about.philosophy.3.desc"),
+    },
+    {
+      icon: Globe,
+      title: t("about.philosophy.4.title"),
+      description: t("about.philosophy.4.desc"),
+    },
+  ];
+
+  const stream1Services = [
+    t("about.stream1.services.1"),
+    t("about.stream1.services.2"),
+    t("about.stream1.services.3"),
+    t("about.stream1.services.4"),
+  ];
+
+  const stream1Audience = [
+    t("about.stream1.audience.1"),
+    t("about.stream1.audience.2"),
+    t("about.stream1.audience.3"),
+    t("about.stream1.audience.4"),
+  ];
+
+  const stream2Services = [
+    t("about.stream2.services.1"),
+    t("about.stream2.services.2"),
+    t("about.stream2.services.3"),
+    t("about.stream2.services.4"),
+  ];
+
+  const stream2Audience = [
+    t("about.stream2.audience.1"),
+    t("about.stream2.audience.2"),
+    t("about.stream2.audience.3"),
+    t("about.stream2.audience.4"),
+  ];
+
+  const valueProps = [
+    {
+      icon: Heart,
+      title: t("about.why.1.title"),
+      description: t("about.why.1.desc"),
+    },
+    {
+      icon: Award,
+      title: t("about.why.2.title"),
+      description: t("about.why.2.desc"),
+    },
+    {
+      icon: Globe,
+      title: t("about.why.3.title"),
+      description: t("about.why.3.desc"),
+    },
+    {
+      icon: Shield,
+      title: t("about.why.4.title"),
+      description: t("about.why.4.desc"),
+    },
+    {
+      icon: Handshake,
+      title: t("about.why.5.title"),
+      description: t("about.why.5.desc"),
+    },
+  ];
+
   return (
     <>
       <SEOHead
@@ -126,35 +120,30 @@ export default function About() {
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center">
                 <Badge variant="outline" className="mb-6" data-testid="badge-about-us">
-                  About Primacy In-Home Care
+                  {t("about.badge")}
                 </Badge>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight" data-testid="heading-about">
-                  Caring for Life's Golden Era{" "}
-                  <span className="text-primary block mt-2">with Dignity and Professionalism</span>
+                  {t("about.title.1")}{" "}
+                  <span className="text-primary block mt-2">{t("about.title.2")}</span>
                 </h1>
                 <div className="max-w-2xl mx-auto space-y-4 mb-10">
                   <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-                    Primacy In-Home Care &ndash; Kerala provides trusted, professional in-home care
-                    services that support older adults and individuals with care needs to live safely,
-                    independently, and with dignity. We work in partnership with families to deliver
-                    care that respects personal values, cultural traditions, and individual choice.
+                    {t("about.desc.1")}
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    We recognise that care needs arise in two ways &mdash; sometimes suddenly, and
-                    sometimes gradually. That is why our services are delivered through two clearly
-                    defined care streams, designed to support families at every stage.
+                    {t("about.desc.2")}
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="#two-streams">
                     <Button size="lg" className="gap-2" data-testid="button-explore-services">
-                      Explore Our Care Services
+                      {t("about.btn.explore")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </a>
                   <Link href="/contact">
                     <Button size="lg" variant="outline" data-testid="button-talk-team">
-                      Talk to Our Care Team
+                      {t("about.btn.talk")}
                     </Button>
                   </Link>
                 </div>
@@ -168,14 +157,12 @@ export default function About() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
-                <Badge variant="outline" className="mb-4" data-testid="badge-philosophy">Our Philosophy</Badge>
+                <Badge variant="outline" className="mb-4" data-testid="badge-philosophy">{t("about.philosophy.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="heading-philosophy">
-                  Dignity at Every Stage of Care
+                  {t("about.philosophy.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  At Primacy In-Home Care, we believe that every individual deserves care that
-                  upholds their independence, honours their values, and includes their family
-                  in every decision.
+                  {t("about.philosophy.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -203,14 +190,12 @@ export default function About() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-16">
-                <Badge variant="outline" className="mb-4" data-testid="badge-two-streams">Our Care Model</Badge>
+                <Badge variant="outline" className="mb-4" data-testid="badge-two-streams">{t("about.streams.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="heading-two-streams">
-                  Two Streams of Care
+                  {t("about.streams.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Our services are organised into two distinct care streams, each designed to
-                  meet families at their point of need &mdash; whether that need is immediate or
-                  forward-looking.
+                  {t("about.streams.subtitle")}
                 </p>
               </div>
             </ScrollReveal>
@@ -223,18 +208,17 @@ export default function About() {
                     <div className="grid lg:grid-cols-2">
                       <div className="p-8 lg:p-10">
                         <div className="flex items-center gap-3 mb-6">
-                          <Badge variant="secondary" data-testid="badge-stream-1">Stream 1</Badge>
+                          <Badge variant="secondary" data-testid="badge-stream-1">{t("about.stream1.badge")}</Badge>
                           <AlertTriangle className="h-5 w-5 text-primary" />
                         </div>
                         <h3 className="text-2xl font-bold mb-3" data-testid="heading-stream-1">
-                          Supported Independent Living (SIL) & Immediate Care Services
+                          {t("about.stream1.title")}
                         </h3>
                         <p className="text-muted-foreground mb-6 leading-relaxed">
-                          This stream addresses urgent, high-need, or transition-based care situations.
-                          It is the crisis response and clinical care arm of Primacy In-Home Care.
+                          {t("about.stream1.desc")}
                         </p>
                         <div className="mb-6">
-                          <h4 className="font-semibold mb-3">Services Included:</h4>
+                          <h4 className="font-semibold mb-3">{t("about.stream1.services.title")}</h4>
                           <ul className="space-y-2">
                             {stream1Services.map((service, index) => (
                               <li key={index} className="flex items-start gap-2 text-sm text-muted-foreground">
@@ -245,17 +229,17 @@ export default function About() {
                           </ul>
                         </div>
                         <p className="text-sm italic text-muted-foreground border-l-2 border-primary pl-4 mb-6">
-                          "When care is needed now, families can rely on professional, compassionate support."
+                          "{t("about.stream1.quote")}"
                         </p>
                         <Link href="/immediate-care">
                           <Button className="gap-2" data-testid="button-stream-1-learn-more">
-                            Learn More About Stream 1
+                            {t("about.stream1.btn")}
                             <ArrowRight className="h-4 w-4" />
                           </Button>
                         </Link>
                       </div>
                       <div className="p-8 lg:p-10 bg-muted/30 border-t lg:border-t-0 lg:border-l">
-                        <h4 className="font-semibold mb-4">Who This Is For:</h4>
+                        <h4 className="font-semibold mb-4">{t("about.stream1.audience.title")}</h4>
                         <div className="space-y-3">
                           {stream1Audience.map((item, index) => (
                             <div key={index} className="flex items-start gap-3 p-3 bg-background rounded-md" data-testid={`stream1-audience-${index}`}>
@@ -279,25 +263,21 @@ export default function About() {
                     <div className="grid lg:grid-cols-2">
                       <div className="p-8 lg:p-10">
                         <div className="flex items-center gap-3 mb-6">
-                          <Badge data-testid="badge-stream-2">Stream 2</Badge>
-                          <Badge variant="outline" className="text-xs">Recommended Path</Badge>
+                          <Badge data-testid="badge-stream-2">{t("about.stream2.badge")}</Badge>
+                          <Badge variant="outline" className="text-xs">{t("about.stream2.recommended")}</Badge>
                           <CalendarClock className="h-5 w-5 text-primary" />
                         </div>
                         <h3 className="text-2xl font-bold mb-3" data-testid="heading-stream-2">
-                          Dignified Aging Assessment, Care Planning & Care Coordination
+                          {t("about.stream2.title")}
                         </h3>
                         <p className="text-muted-foreground mb-4 leading-relaxed">
-                          This stream focuses on proactive, future-focused care planning.
-                          It is designed to help families plan ahead, preserve independence,
-                          and avoid crisis-driven decisions.
+                          {t("about.stream2.desc.1")}
                         </p>
                         <p className="text-muted-foreground mb-6 leading-relaxed">
-                          Parents once planned their children's lives with care. This stream allows
-                          children and families to professionally plan their parents' Golden Era &mdash;
-                          thoughtfully, respectfully, and with confidence.
+                          {t("about.stream2.desc.2")}
                         </p>
                         <div className="mb-6">
-                          <h4 className="font-semibold mb-3">Services Included:</h4>
+                          <h4 className="font-semibold mb-3">{t("about.stream2.services.title")}</h4>
                           <ul className="space-y-2">
                             {stream2Services.map((service, index) => (
                               <li key={index} className="flex items-start gap-2 text-sm text-muted-foreground">
@@ -308,17 +288,17 @@ export default function About() {
                           </ul>
                         </div>
                         <p className="text-sm italic text-muted-foreground border-l-2 border-primary pl-4 mb-6">
-                          "Aging well is not about reacting to crisis &mdash; it is about planning with intention."
+                          "{t("about.stream2.quote")}"
                         </p>
                         <Link href="/dignified-aging">
                           <Button className="gap-2" data-testid="button-stream-2-learn-more">
-                            Explore Golden Era Planning
+                            {t("about.stream2.btn")}
                             <ArrowRight className="h-4 w-4" />
                           </Button>
                         </Link>
                       </div>
                       <div className="p-8 lg:p-10 bg-muted/30 border-t lg:border-t-0 lg:border-l">
-                        <h4 className="font-semibold mb-4">Who This Is For:</h4>
+                        <h4 className="font-semibold mb-4">{t("about.stream2.audience.title")}</h4>
                         <div className="space-y-3">
                           {stream2Audience.map((item, index) => (
                             <div key={index} className="flex items-start gap-3 p-3 bg-background rounded-md" data-testid={`stream2-audience-${index}`}>
@@ -342,29 +322,27 @@ export default function About() {
             <ScrollReveal variant="fade-up">
               <div className="max-w-3xl mx-auto text-center">
                 <h2 className="text-2xl md:text-3xl font-bold mb-6" data-testid="heading-connector">
-                  Care That Moves With You
+                  {t("about.connector.title")}
                 </h2>
                 <p className="text-lg md:text-xl leading-relaxed mb-4 opacity-90">
-                  Our two streams are not separate silos. They are part of a single, coordinated
-                  care system designed to support families through every stage of life.
+                  {t("about.connector.desc")}
                 </p>
                 <div className="max-w-2xl mx-auto space-y-4 mb-8 text-left">
                   <div className="flex items-start gap-3 p-4 bg-white/10 rounded-md" data-testid="connector-point-1">
                     <ArrowRight className="h-5 w-5 shrink-0 mt-0.5" />
-                    <span>Clients may enter via Stream 1 (crisis) and later transition into Stream 2 (proactive planning)</span>
+                    <span>{t("about.connector.1")}</span>
                   </div>
                   <div className="flex items-start gap-3 p-4 bg-white/10 rounded-md" data-testid="connector-point-2">
                     <ArrowRight className="h-5 w-5 shrink-0 mt-0.5" />
-                    <span>Clients in Stream 2 may access Stream 1 services if needs escalate</span>
+                    <span>{t("about.connector.2")}</span>
                   </div>
                   <div className="flex items-start gap-3 p-4 bg-white/10 rounded-md" data-testid="connector-point-3">
                     <ArrowRight className="h-5 w-5 shrink-0 mt-0.5" />
-                    <span>Care is continuous and coordinated, not fragmented</span>
+                    <span>{t("about.connector.3")}</span>
                   </div>
                 </div>
                 <p className="text-xl md:text-2xl font-medium leading-relaxed italic" data-testid="connector-quote">
-                  "Whether care is needed urgently or planned thoughtfully, Primacy In-Home Care
-                  provides continuity, dignity, and professional support at every stage."
+                  "{t("about.connector.quote")}"
                 </p>
               </div>
             </ScrollReveal>
@@ -376,13 +354,12 @@ export default function About() {
           <div className="container mx-auto px-4">
             <ScrollReveal variant="fade-up">
               <div className="text-center mb-12">
-                <Badge variant="outline" className="mb-4" data-testid="badge-why-primacy">Why Choose Us</Badge>
+                <Badge variant="outline" className="mb-4" data-testid="badge-why-primacy">{t("about.why.badge")}</Badge>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="heading-why-primacy">
-                  Why Primacy In-Home Care
+                  {t("about.why.title")}
                 </h2>
                 <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                  Families choose Primacy because we combine clinical excellence with genuine
-                  compassion, delivering care that is both professional and deeply personal.
+                  {t("about.why.subtitle")}
                 </p>
               </div>
             </ScrollReveal>

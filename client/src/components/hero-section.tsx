@@ -46,7 +46,7 @@ export function HeroSection() {
           <div className="flex flex-col sm:flex-row gap-4 mb-8">
             <Link href="/dignified-aging#assessment">
               <Button size="lg" className="w-full sm:w-auto gap-2" data-testid="button-hero-assessment">
-                Free Golden Era Assessment
+                {t("hero.assessment.btn")}
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
@@ -64,7 +64,7 @@ export function HeroSection() {
 
           <Link href="/immediate-care">
             <button className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="button-hero-immediate-care">
-              Need immediate care? Get urgent support now
+              {t("hero.immediate.link")}
               <ArrowRight className="h-3 w-3" />
             </button>
           </Link>

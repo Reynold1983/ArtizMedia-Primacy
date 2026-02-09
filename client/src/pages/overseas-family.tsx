@@ -18,59 +18,62 @@ import { Card, CardContent } from "@/components/ui/card";
 import { SEOHead } from "@/components/seo-head";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { PHONE_NUMBER, WHATSAPP_NUMBER } from "@/lib/constants";
+import { useLanguage } from "@/lib/language-context";
 import nriFamilyImage from "@/assets/images/nri-family.jpg";
 
-const features = [
-  {
-    icon: Smartphone,
-    title: "Digital Health Portal",
-    description: "Access comprehensive health records, daily care notes, and vital readings anytime, anywhere through our secure online portal.",
-    details: ["Daily health updates", "Medication tracking", "Care team notes", "Photo updates"],
-  },
-  {
-    icon: Video,
-    title: "Video Consultations",
-    description: "Schedule video calls with our medical team or simply connect with your loved ones through our integrated video platform.",
-    details: ["Doctor consultations", "Family video calls", "Virtual home tours", "Care plan reviews"],
-  },
-  {
-    icon: Bell,
-    title: "Real-Time Alerts",
-    description: "Receive instant notifications for any health changes, appointment reminders, or emergency situations.",
-    details: ["Emergency alerts", "Health changes", "Appointment reminders", "Care updates"],
-  },
-  {
-    icon: Clock,
-    title: "24/7 Support",
-    description: "Our support team is available round-the-clock, regardless of your time zone, to address any concerns.",
-    details: ["Timezone-aware support", "Emergency response", "WhatsApp access", "Email support"],
-  },
-];
-
-const howItWorks = [
-  {
-    step: 1,
-    title: "Initial Consultation",
-    description: "We discuss your loved one's needs via video call, understanding their health status and care requirements.",
-  },
-  {
-    step: 2,
-    title: "Care Plan Development",
-    description: "Our medical team creates a personalized care plan, which we review with you before implementation.",
-  },
-  {
-    step: 3,
-    title: "Portal Setup",
-    description: "You get access to our digital health portal where you can monitor care in real-time.",
-  },
-  {
-    step: 4,
-    title: "Ongoing Care & Updates",
-    description: "Regular updates, video consultations, and 24/7 access to your loved one's care team.",
-  },
-];
-
 export default function OverseasFamily() {
+  const { t } = useLanguage();
+
+  const features = [
+    {
+      icon: Smartphone,
+      title: t("overseas.feature.1.title"),
+      description: t("overseas.feature.1.desc"),
+      details: ["Daily health updates", "Medication tracking", "Care team notes", "Photo updates"],
+    },
+    {
+      icon: Video,
+      title: t("overseas.feature.2.title"),
+      description: t("overseas.feature.2.desc"),
+      details: ["Doctor consultations", "Family video calls", "Virtual home tours", "Care plan reviews"],
+    },
+    {
+      icon: Bell,
+      title: t("overseas.feature.3.title"),
+      description: t("overseas.feature.3.desc"),
+      details: ["Emergency alerts", "Health changes", "Appointment reminders", "Care updates"],
+    },
+    {
+      icon: Clock,
+      title: t("overseas.feature.4.title"),
+      description: t("overseas.feature.4.desc"),
+      details: ["Timezone-aware support", "Emergency response", "WhatsApp access", "Email support"],
+    },
+  ];
+
+  const howItWorks = [
+    {
+      step: 1,
+      title: t("overseas.how.1.title"),
+      description: t("overseas.how.1.desc"),
+    },
+    {
+      step: 2,
+      title: t("overseas.how.2.title"),
+      description: t("overseas.how.2.desc"),
+    },
+    {
+      step: 3,
+      title: t("overseas.how.3.title"),
+      description: t("overseas.how.3.desc"),
+    },
+    {
+      step: 4,
+      title: t("overseas.how.4.title"),
+      description: t("overseas.how.4.desc"),
+    },
+  ];
+
   const handleWhatsApp = () => {
     window.open(`https://wa.me/${WHATSAPP_NUMBER}`, "_blank");
   };
@@ -89,29 +92,26 @@ export default function OverseasFamily() {
           <div className="container mx-auto px-4 relative">
             <div className="grid gap-12 lg:grid-cols-2 items-center">
               <div>
-                <Badge variant="outline" className="mb-4">For NRI Families</Badge>
+                <Badge variant="outline" className="mb-4">{t("overseas.badge")}</Badge>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                  Bridge the Distance with Peace of Mind
+                  {t("overseas.title")}
                 </h1>
                 <p className="text-lg text-muted-foreground mb-6">
-                  Living abroad doesn't mean being disconnected from your parents' wellbeing. 
-                  Our Bridge Care service keeps you involved in every aspect of their care, 
-                  no matter where you are in the world.
+                  {t("overseas.desc.1")}
                 </p>
                 <p className="text-muted-foreground mb-8">
-                  With real-time health updates, video consultations, and 24/7 support, 
-                  you'll always know that your loved ones are receiving the best care possible.
+                  {t("overseas.desc.2")}
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <Link href="/dignified-aging#assessment">
                     <Button size="lg" className="gap-2" data-testid="button-overseas-assessment">
-                      Free Golden Era Assessment
+                      {t("overseas.btn.assessment")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </Link>
                   <Button size="lg" variant="outline" onClick={handleWhatsApp} className="gap-2" data-testid="button-overseas-whatsapp">
                     <MessageCircle className="h-4 w-4" />
-                    WhatsApp Us
+                    {t("overseas.btn.whatsapp")}
                   </Button>
                 </div>
               </div>
@@ -129,8 +129,8 @@ export default function OverseasFamily() {
                     <div className="flex items-center gap-3">
                       <Globe className="h-8 w-8 text-primary" />
                       <div>
-                        <p className="font-semibold">Serving NRI families</p>
-                        <p className="text-xs text-muted-foreground">UK, USA, Australia, Canada & more</p>
+                        <p className="font-semibold">{t("overseas.serving")}</p>
+                        <p className="text-xs text-muted-foreground">{t("overseas.serving.countries")}</p>
                       </div>
                     </div>
                   </CardContent>
@@ -144,10 +144,10 @@ export default function OverseasFamily() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Stay Connected, Stay Informed
+                {t("overseas.connected.title")}
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Our comprehensive digital solutions ensure you're always part of your loved one's care journey.
+                {t("overseas.connected.subtitle")}
               </p>
             </div>
 
@@ -182,9 +182,9 @@ export default function OverseasFamily() {
         <section className="py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">How It Works</h2>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">{t("overseas.how.title")}</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Getting started is simple. Here's how we bring quality care to your loved ones.
+                {t("overseas.how.subtitle")}
               </p>
             </div>
 
